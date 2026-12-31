@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gas exchange: interactive class set</title><meta name="claude:search" content="Interactive class set on gas exchange in domestic animals: partial pressures, alveolar air, hyper- and hypoventilation, diffusion across the respiratory membrane, factors affecting diffusion, ventilation-perfusion matching and fetal gas exchange, with clinical cases and a test-yourself quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAF7FB;--surf:#FFFFFF;--surf2:#F2EDF5;--ink:#231A2F;--mute:#6B6178;--line:#DDD3E3;
+  --accent:#4B3A8C;--onaccent:#FFFFFF;--hl:#D98E04;
+  --rbc:#C8203E;--deoxy:#7E2141;--old:#9A5562;--nuc:#4B3A8C;--stem:#D9CBE8;--baso:#5F74C6;--baso2:#8C9BDB;
+  --poly:#A77BB4;--orth:#E2899C;--lumen:#FBF0D8;--plasma:#EDCB72;--bili:#D9A21B;--mac:#CBD6EE;--epo:#1F8A80;
+  --brown:#7B4A2A;--alpha:#ABA0E2;--beta:#EDAFC3;--heme:#D2691E;--mucosa:#F0A3B3;--jaund:#E2BE3A;
+  --warn:#C62828;--ok:#2E7D57;--glass:#9AA3B5;--clay:#E3DDD5;--buffy:#ECE8F0;--feces:#C9A27E;--kid:#D97C8E;--okbg:#E2F3E9;--lumen2:#FFF9EC;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#15111B;--surf:#1F1927;--surf2:#2A2333;--ink:#EFE9F4;--mute:#A89DB5;--line:#3D3447;
+    --accent:#A99BF0;--onaccent:#15111B;--hl:#F2B33D;
+    --rbc:#E8475F;--deoxy:#B23E62;--old:#B97A86;--nuc:#9D8DE6;--stem:#4E3F63;--baso:#7488DA;--baso2:#5B6AA8;
+    --poly:#9C70AC;--orth:#D97389;--lumen:#2E2618;--plasma:#E2BF63;--bili:#F0B93A;--mac:#3A4A6E;--epo:#3CC3B4;
+    --brown:#A8693F;--alpha:#6E60B8;--beta:#B76A86;--heme:#E88A3C;--mucosa:#C97585;--jaund:#E2BE3A;
+    --warn:#FF6B6B;--ok:#52C28A;--glass:#7C8496;--clay:#5A544D;--buffy:#C9C4D2;--feces:#8C6A4C;--kid:#B95C70;--okbg:#16352A;--lumen2:#3A3020;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#15111B;--surf:#1F1927;--surf2:#2A2333;--ink:#EFE9F4;--mute:#A89DB5;--line:#3D3447;
+  --accent:#A99BF0;--onaccent:#15111B;--hl:#F2B33D;
+  --rbc:#E8475F;--deoxy:#B23E62;--old:#B97A86;--nuc:#9D8DE6;--stem:#4E3F63;--baso:#7488DA;--baso2:#5B6AA8;
+  --poly:#9C70AC;--orth:#D97389;--lumen:#2E2618;--plasma:#E2BF63;--bili:#F0B93A;--mac:#3A4A6E;--epo:#3CC3B4;
+  --brown:#A8693F;--alpha:#6E60B8;--beta:#B76A86;--heme:#E88A3C;--mucosa:#C97585;--jaund:#E2BE3A;
+  --warn:#FF6B6B;--ok:#52C28A;--glass:#7C8496;--clay:#5A544D;--buffy:#C9C4D2;--feces:#8C6A4C;--kid:#B95C70;--okbg:#16352A;--lumen2:#3A3020;
+  color-scheme:dark;
+}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+button:disabled{opacity:.4;cursor:default}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.5}
+.app{display:grid;grid-template-columns:260px minmax(0,1fr);max-width:1440px;margin:0 auto}
+.side{padding:28px 18px;border-right:1px solid var(--line);position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto}
+.side h1{font-size:1.6rem;line-height:1.1;margin:0 0 6px;letter-spacing:-.01em}
+.side .lede{margin:0 0 18px;color:var(--mute);font-size:.92rem}
+.grp{font-size:.88rem;color:var(--mute);margin:18px 10px 4px;font-weight:700}
+.nav a{display:flex;gap:10px;align-items:baseline;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:.98rem;line-height:1.3}
+.nav a .n{color:var(--mute);font-variant-numeric:tabular-nums;min-width:1.3em;text-align:right}
+.nav a:hover{background:var(--surf2)}
+.nav a[aria-current="page"]{background:var(--surf2);font-weight:700}
+.nav a[aria-current="page"] .n{color:var(--accent)}
+main{padding:28px 32px 48px;min-width:0}
+.mhead{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.mhead h2{font-size:2rem;margin:0;line-height:1.12;letter-spacing:-.015em;max-width:30ch}
+.mhead .ref{color:var(--mute);margin:6px 0 0;font-size:.95rem}
+button{font:inherit;font-size:.95rem;border:1px solid var(--line);background:var(--surf);color:var(--ink);border-radius:999px;padding:8px 16px;cursor:pointer;line-height:1.2}
+button:hover{border-color:var(--accent)}
+button.primary{background:var(--accent);color:var(--onaccent);border-color:var(--accent);font-weight:700}
+button.link{border:0;background:none;padding:0;color:var(--accent);text-decoration:underline;font-weight:700;margin-left:6px}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,.node:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.scen{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 12px;min-height:4px}
+.scen button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.stage{background:var(--surf);border:1px solid var(--line);border-radius:18px;overflow-x:auto}
+.stage>svg{display:block;width:100%;height:auto;min-width:620px}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 28px;margin-top:16px;align-items:start}
+.cap{font-size:1.22rem;line-height:1.5;max-width:66ch;margin:0}
+.ask{margin:12px 0 0;padding:12px 16px;border-left:4px solid var(--hl);background:var(--surf2);border-radius:0 12px 12px 0;max-width:66ch;font-size:1.08rem}
+.ask b.k{display:block;font-size:.85rem;color:var(--mute)}
+.ask .ans{display:block;margin-top:10px;padding:10px 14px;border-radius:10px;background:var(--okbg);border-left:5px solid var(--ok);font-weight:700;font-size:1.15rem;line-height:1.45;color:var(--ink)}
+.ask .ans::before{content:"Why: ";color:var(--ok)}
+.mq{margin:4px 0 10px;font-size:1.12rem;font-weight:700}
+.mopts{display:grid;gap:8px}
+.mopt{display:flex;gap:12px;align-items:flex-start;text-align:left;border-radius:12px;padding:10px 14px;background:var(--surf);border:1.5px solid var(--line);width:100%;font-size:1.02rem;line-height:1.4}
+.mopt .ml{font-weight:700;color:var(--accent);min-width:1.1em}
+.mopt:hover:not(:disabled){border-color:var(--accent)}
+.mopt.right{border:2px solid var(--ok);background:var(--okbg)}
+.mopt.right .ml{color:var(--ok)}
+.mopt.wrong{border:2px solid var(--warn);text-decoration:line-through;text-decoration-color:var(--warn)}
+.mopt:disabled{opacity:1;cursor:default}
+.mopt.wrong:disabled{opacity:.7}
+.mfb{margin:10px 0 0;font-weight:700;font-size:1.08rem}
+.mfb.good{color:var(--ok)}.mfb.bad{color:var(--warn)}
+#qBody .ask{border-left:0;background:none;padding:0;max-width:none}
+#qBody .mq{font-size:1.25rem}
+.qscore{text-align:center;font-size:3rem;font-weight:700;margin:10px 0 0;color:var(--accent)}
+.showbtn{display:block;margin-top:10px;border:2px solid var(--ok);color:var(--ok);font-weight:700;background:var(--surf)}
+.showbtn:hover{background:var(--okbg);border-color:var(--ok)}
+.ask .hint{display:block;margin-top:6px;color:var(--mute);font-size:.9rem}
+.ctrl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.ctrl.single .stepbtn,.ctrl.single .toggle{display:none}
+.count{color:var(--mute);font-variant-numeric:tabular-nums;font-size:.95rem;min-width:6.5em;text-align:right}
+.toggle{display:inline-flex;gap:8px;align-items:center;font-size:.95rem;color:var(--mute);cursor:pointer;margin-right:6px}
+.toggle input{width:18px;height:18px;accent-color:var(--accent)}
+.extra{margin-top:20px}
+.extra:empty{display:none}
+.info{background:var(--surf2);border-radius:14px;padding:14px 18px;max-width:72ch;margin-top:12px}
+.info h3{margin:0 0 4px;font-size:1.1rem}
+.info p{margin:0}
+.note{color:var(--mute);font-size:.9rem;max-width:72ch}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.labt{border-collapse:collapse;min-width:420px;font-size:.98rem}
+.labt caption{text-align:left;font-weight:700;padding-bottom:6px}
+.labt td,.labt th{padding:7px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.labt th{color:var(--mute);font-weight:400}
+.scroll{overflow-x:auto}
+.calc{background:var(--surf2);border-radius:14px;padding:14px 18px;max-width:72ch}
+.calc input[type=range]{width:100%;max-width:420px;accent-color:var(--rbc);display:block;margin:8px 0}
+.labgrid{display:grid;grid-template-columns:minmax(220px,340px) minmax(0,1fr);gap:20px;padding:20px;align-items:start}
+.labgrid svg{width:100%;height:auto;display:block}
+.labctl label{display:block;margin:0 0 12px;font-weight:700}
+.labctl select,.labctl input{font:inherit;display:block;margin-top:6px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surf);color:var(--ink);max-width:100%}
+.labctl input{width:9em}
+.fb{font-weight:700;min-height:1.5em;font-size:1.12rem}
+.fb.good{color:var(--ok)} .fb.bad{color:var(--warn)}
+.bars td{white-space:nowrap}
+.bar{display:inline-block;height:12px;border-radius:6px;vertical-align:middle;margin-right:8px}
+.case{background:var(--surf2);border-radius:14px;padding:14px 18px;max-width:72ch;margin-top:12px}
+.case p{margin:8px 0 0}
+.case .ct{font-size:1.12rem}
+.esr-list{max-width:72ch;padding-left:1.2em}
+.esr-list li{margin:6px 0}
+.f-surf{fill:var(--surf)}
+.pent{fill:var(--surf2);stroke:var(--heme);stroke-width:4}
+.bondl{stroke:var(--ink);stroke-width:3;fill:none}
+.rack{fill:var(--surf2);stroke:var(--line);stroke-width:1.5}
+.tag{fill:var(--surf);stroke:var(--line);stroke-width:1.5}
+
+.modal{position:fixed;inset:0;background:rgba(18,12,26,.6);display:flex;align-items:center;justify-content:center;padding:20px;z-index:50}
+.mcard{background:var(--surf);color:var(--ink);border-radius:20px;max-width:920px;width:100%;max-height:calc(100% - 40px);overflow:auto;padding:28px 32px;box-shadow:0 20px 60px rgba(0,0,0,.35);animation:pop .3s ease-out}
+.mcard .mk{margin:0;color:var(--accent);font-weight:700;font-size:.95rem}
+.mcard h2{margin:2px 0 18px;font-size:1.8rem;line-height:1.15}
+.mcols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.mcols section{background:var(--surf2);border-radius:14px;padding:16px 20px}
+.mcols h3{margin:0 0 8px;font-size:1.15rem}
+.mcols ol,.mcols ul{margin:0;padding-left:1.25em}
+.mcols li{margin:7px 0;line-height:1.45}
+.mcols .lead{margin:0 0 4px;color:var(--mute);font-size:.95rem}
+.mfoot{display:flex;justify-content:flex-end;margin-top:20px}
+.mfoot button{font-size:1.05rem;padding:10px 26px}
+@media (max-width:760px){.mcols{grid-template-columns:1fr}.mcard{padding:20px}}
+body.present .side{display:none}
+body.present .app{grid-template-columns:1fr;max-width:none}
+body.present .cap{font-size:1.5rem}
+body.present .ask{font-size:1.25rem}
+@media (max-width:880px){
+  .app{grid-template-columns:1fr}
+  .side{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding:16px 14px 10px}
+  .side .lede{margin-bottom:10px}
+  .nav{display:flex;overflow-x:auto;gap:4px;padding-bottom:6px}
+  .grp{display:none}
+  .nav a{white-space:nowrap;border:1px solid var(--line)}
+  main{padding:18px 14px 40px}
+  .mhead h2{font-size:1.5rem}
+  .panel{grid-template-columns:1fr}
+  .ctrl{justify-content:flex-start}
+  .count{text-align:left}
+  .labgrid{grid-template-columns:1fr}
+  .cap{font-size:1.08rem}
+}
+
+/* SVG */
+.t{fill:var(--ink);font-family:"Atkinson Hyperlegible",system-ui,sans-serif;font-size:15px}
+.t-s{font-size:13px;fill:var(--mute)}
+.t-s2{font-size:12.5px;fill:var(--mute)}
+.t-n{font-size:13px;font-weight:700}
+.t-b{font-weight:700}
+.t-l{font-size:20px;font-weight:700}
+.t-xl{font-size:32px;font-weight:700}
+.t-e{font-size:11.5px;fill:var(--mute)}
+.t-c{text-anchor:middle}
+.warn-t{fill:var(--warn);font-weight:700}
+.on-dark{fill:#fff}
+.f-rbc{fill:var(--rbc)}.f-deoxy{fill:var(--deoxy)}.f-old{fill:var(--old)}.f-nuc{fill:var(--nuc)}
+.f-stem{fill:var(--stem)}.f-baso{fill:var(--baso)}.f-baso2{fill:var(--baso2)}.f-poly{fill:var(--poly)}.f-orth{fill:var(--orth)}
+.f-lumen{fill:var(--lumen)}.f-plasma{fill:var(--plasma)}.f-bili{fill:var(--bili)}.f-mac{fill:var(--mac)}
+.f-epo{fill:var(--epo)}.f-brown{fill:var(--brown)}.f-alpha{fill:var(--alpha)}.f-beta{fill:var(--beta)}
+.f-heme{fill:var(--heme)}.f-fe{fill:var(--ink)}.f-o2{fill:var(--rbc)}.f-mute{fill:var(--mute)}.f-surf2{fill:var(--surf2)}
+.f-accent{fill:var(--accent)}.f-kid{fill:var(--kid)}.f-mucosa{fill:var(--mucosa)}.f-buffy{fill:var(--buffy)}.f-clay{fill:var(--clay)}
+.rbc-c{fill:#fff;opacity:.28}
+.rim{stroke:rgba(0,0,0,.18);stroke-width:1.2}
+.sh,.box,.box-mac,.box-fec,.nb{filter:url(#sh)}
+.chr{fill:#000;opacity:.22}
+.fat{fill:var(--surf);stroke:var(--line);stroke-width:1.5}
+.endo{fill:var(--nuc);opacity:.55}
+.bob{transform-box:fill-box;transform-origin:center}
+.on .bob{animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateX(14px)}}
+.oldc{stroke:var(--ink);stroke-width:2.5;stroke-dasharray:4 3}
+.wall{fill:none;stroke:var(--deoxy);stroke-width:7}
+.macs{stroke:var(--nuc);stroke-width:2}
+.burst{fill:none;stroke:var(--warn);stroke-width:4;stroke-linecap:round}
+.box{fill:var(--surf2);stroke:var(--line);stroke-width:1.5}
+.box-mac{fill:var(--mac);stroke:var(--line);stroke-width:1.5}
+.box-fec{fill:var(--feces);stroke:var(--line);stroke-width:1.5}
+.arr{fill:none;stroke:var(--mute);stroke-width:2.5;marker-end:url(#ah)}
+.arr.dash{stroke-dasharray:5 5}
+.flow{stroke-dasharray:9 7;animation:dash 1.2s linear infinite}
+.ves-a{fill:none;stroke:var(--rbc);stroke-width:20;opacity:.22;stroke-linecap:round}
+.ves-v{fill:none;stroke:var(--deoxy);stroke-width:20;opacity:.22;stroke-linecap:round}
+.alv{fill:var(--lumen);stroke:var(--rbc);stroke-width:1.5;opacity:.9}
+.cellb{fill:var(--surf2);stroke:var(--line);stroke-width:1.5}
+.glass{fill:none;stroke:var(--glass);stroke-width:3}
+.tick{stroke:var(--mute);stroke-width:1.2}
+.nucleolus{fill:var(--stem);opacity:.8}
+.elb{fill:var(--surf);opacity:.92}
+.node{cursor:pointer}
+.node .nb{fill:var(--surf2);stroke:var(--line);stroke-width:2}
+.node.k-iron .nb{stroke:var(--heme)} .node.k-low .nb{stroke:var(--baso)} .node.k-high .nb{stroke:var(--rbc)} .node.k-poly .nb{stroke:var(--epo)} .node.k-root .nb{stroke:var(--accent);stroke-width:2.5}
+.node:hover .nb{fill:var(--surf)}
+.node:focus{outline:none}
+.node.sel .nb{fill:var(--surf);stroke:var(--accent);stroke-width:3.5}
+.node.right .nb{stroke:var(--ok);stroke-width:5}
+.node.wrong .nb{stroke:var(--warn);stroke-width:5}
+.nq{opacity:0}
+.quiz .node:not(.rev) .nl{opacity:0}
+.quiz .node:not(.rev) .nq{opacity:1}
+
+/* step engine */
+[data-k]{opacity:0}
+[data-k].on{opacity:1}
+.now{animation:pop .7s ease-out both}
+.dim{opacity:.18!important}
+.hot>rect,.hot>ellipse,.hot>path,.hot>circle,rect.hot,path.hot,ellipse.hot{stroke:var(--hl)!important;stroke-width:4.5px!important}
+.hot>path.arr,path.arr.hot{stroke:var(--mute)!important;stroke-width:2.5px!important}
+.hot>path.arr.thk{stroke-width:3.5px!important}
+.hot>g>rect.box{stroke:var(--hl)!important;stroke-width:3px!important}
+.predict-hide .now.lab,.predict-hide .now .lab{opacity:0!important}
+.sq,.stuck,.sq2,.drift,.driftL,.blink{transform-box:fill-box;transform-origin:center}
+.now .sq{animation:sq 4.2s ease-in-out both}
+.now .stuck{animation:stuck 3s ease-in both}
+.now .sq2{animation:sq2 3.6s ease-in-out both}
+.on .drift{animation:drift 1.8s ease-in infinite}
+.on .driftL{animation:driftL 1.8s ease-in infinite}
+.f-co2{fill:var(--mute)}
+.on .blink{animation:blink 1.6s ease-in-out infinite}
+.tubeG{transform-box:view-box;transform-origin:210px 230px}
+.tubeG.spin{animation:spin 1.6s cubic-bezier(.55,0,.25,1)}
+@keyframes pop{from{opacity:0}to{opacity:1}}
+@keyframes dash{to{stroke-dashoffset:-16}}
+@keyframes sq{0%{transform:translateX(0)}30%{transform:translateX(150px)}42%{transform:translateX(215px) scale(1.55,.55)}70%{transform:translateX(400px) scale(1.55,.55)}82%{transform:translateX(470px)}100%{transform:translateX(560px)}}
+@keyframes stuck{0%{transform:translateX(0)}70%{transform:translateX(150px)}80%{transform:translateX(160px) scale(1.06,.9)}88%{transform:translateX(152px)}100%{transform:translateX(158px) scale(1.06,.9)}}
+@keyframes sq2{0%{transform:translateX(0)}35%{transform:translateX(42px)}48%{transform:translateX(70px) scale(1.7,.45)}62%{transform:translateX(92px) scale(1.7,.45)}74%{transform:translateX(112px)}100%{transform:translateX(150px)}}
+@keyframes drift{0%{transform:translateX(-18px);opacity:0}30%{opacity:1}100%{transform:translateX(26px);opacity:0}}
+@keyframes blink{50%{opacity:.25}}
+@keyframes driftL{0%{transform:translateX(18px);opacity:0}30%{opacity:1}100%{transform:translateX(-26px);opacity:0}}
+@keyframes spin{to{transform:rotate(1080deg)}}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important}
+  .flow{stroke-dasharray:none}
+}
+
+/* ---------- white blood cell additions ---------- */
+:root{--cyto:#F3DFE9;--ngran:#B98FC4;--eos:#E2572F;--basg:#383A96;--mono:#C3CDE8;--lymph:#A8C3EE;--bact:#3F8F4F;--paras:#B0703C;--hist:#D98E04;--tissue:#FCF3F5}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--cyto:#5B4556;--ngran:#C9A2D2;--eos:#F0703F;--basg:#8A8EF0;--mono:#4B5A7C;--lymph:#4D6896;--bact:#63C077;--paras:#C98B55;--hist:#F2B33D;--tissue:#241B22}
+}
+:root[data-theme="dark"]{--cyto:#5B4556;--ngran:#C9A2D2;--eos:#F0703F;--basg:#8A8EF0;--mono:#4B5A7C;--lymph:#4D6896;--bact:#63C077;--paras:#C98B55;--hist:#F2B33D;--tissue:#241B22}
+.f-cyto{fill:var(--cyto)}.f-ngran{fill:var(--ngran)}.f-eos{fill:var(--eos)}.f-basg{fill:var(--basg)}.f-mono{fill:var(--mono)}.f-lymph{fill:var(--lymph)}
+.f-bact{fill:var(--bact)}.f-paras{fill:var(--paras)}.f-hist{fill:var(--hist)}.f-tissue{fill:var(--tissue)}
+.strand,.horse{stroke:var(--nuc);fill:none;stroke-linecap:round}
+.worm{stroke:var(--paras);fill:none;stroke-width:10;stroke-linecap:round}
+.gcell{fill:var(--surf);stroke:var(--mute);stroke-width:1.5}
+.gnuc{fill:var(--mute);opacity:.3}
+.deadc{fill:none;stroke:var(--mute);stroke-width:2;stroke-dasharray:4 4}
+.ves-l{fill:none;stroke:var(--epo);stroke-width:20;opacity:.25;stroke-linecap:round}
+.brk{fill:none;stroke:var(--mute);stroke-width:2}
+.ring{fill:none;stroke:var(--hl);stroke-width:4}
+.hc{fill:none}
+.aby{fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round}
+.field{fill:var(--lumen2);stroke:var(--glass);stroke-width:6}
+.band{fill:var(--okbg);stroke:var(--ok);stroke-width:1.5}
+.mig,.grow{transform-box:fill-box;transform-origin:center}
+.now .mig{animation:dia 4.4s ease-in-out both}
+.now .grow{animation:grow 2.8s ease-out both}
+@keyframes mig{0%{transform:translate(0,0)}38%{transform:translate(var(--mx),0)}52%{transform:translate(var(--mx),calc(var(--dy)*.28)) scale(.7,1.22)}66%{transform:translate(var(--mx),calc(var(--dy)*.5))}100%{transform:translate(var(--dx),var(--dy))}}
+@keyframes grow{from{transform:scale(.38)}to{transform:scale(1)}}
+.dbtns{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:8px;margin:0 0 10px}
+.dbtns button{border-radius:12px;padding:10px 12px;font-weight:700;border-width:1.5px}
+.keyrow{display:flex;gap:18px;flex-wrap:wrap;margin:12px 0 4px}
+.keyrow figure{margin:0;text-align:center;font-size:.92rem;color:var(--mute);max-width:120px}
+.keyrow figure b{display:block;color:var(--ink)}
+.keyrow svg{width:76px;height:76px;display:block;margin:0 auto 4px}
+.rng{display:inline-block;position:relative;width:210px;height:12px;border-radius:6px;background:var(--surf);border:1px solid var(--line);vertical-align:middle;margin-right:8px}
+.rng i{position:absolute;top:0;bottom:0;border-radius:6px;background:var(--ok)}
+.labt td.num,.labt th.num{text-align:right;font-variant-numeric:tabular-nums}
+
+.labgrid>*{min-width:0}
+#dTab{min-width:0;width:100%;max-width:520px}
+.labt td.num{white-space:nowrap}
+
+.endc{fill:var(--deoxy)}
+.chd{fill:var(--mute);opacity:.55}.chl{stroke:var(--mute);stroke-width:1;opacity:.3}
+@keyframes dia{0%{transform:translate(0,0)}30%,38%{transform:translate(var(--gx),var(--gy0))}48%{transform:translate(var(--gx),var(--gy1)) scale(.32,1.25)}58%{transform:translate(var(--gx),var(--gy2)) scale(1)}100%{transform:translate(var(--dx),var(--dy))}}
+.thru,.slide{transform-box:fill-box;transform-origin:center}
+.now .slide{animation:slide 1.8s ease-in-out both}
+@keyframes slide{from{transform:translate(var(--sx),var(--sy))}}
+.now .thru{animation:thru 3s ease-in-out both}
+@keyframes thru{0%,15%{transform:translate(0,0)}50%{transform:translate(0,var(--gy1)) scale(.32,1.3)}80%,100%{transform:translate(0,var(--gy2)) scale(1)}}
+.on .thru{transform:translate(0,var(--gy2))}
+
+.f-skin{fill:#F2C6B4}.skc{fill:#F7D6C8;stroke:#E0A994;stroke-width:1}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .f-skin{fill:#6E4A40}:root:not([data-theme="light"]) .skc{fill:#80584C;stroke:#9C6E60}}
+:root[data-theme="dark"] .f-skin{fill:#6E4A40}:root[data-theme="dark"] .skc{fill:#80584C;stroke:#9C6E60}
+.burst{fill:var(--warn)}
+.box.trig{stroke:var(--accent);stroke-width:2.5}.box.histb{stroke:var(--hist);stroke-width:2.5}.box.sysb{stroke:var(--warn);stroke-width:2.5}
+.box.ring{stroke:var(--hl);stroke-width:3}
+
+
+/* ---------- platelet and hemostasis additions ---------- */
+:root{--plt:#A3AEEA;--pltg:#4A54A6;--mk:#DCE0F8;--col:#6E9A2E;--colL:#DCEBC2;--fib:#E3A21A;--thr:#E0456A;--adp:#C5E6EF;--pgi:#F9C3CC;--thrb:#F8CDD7;--fibb:#F8E2AA;--tpob:#C6EAE5;--pf3b:#E5D2EC;--sm:#E8917C;--smn:#C25A43;--ifl:#CFE5F7;--ser:#EED36A;--bru:#5D4B9A;--liv:#9C4A3A}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--plt:#8592D8;--pltg:#D3D8FF;--mk:#3B4170;--col:#A4CC63;--colL:#34421F;--fib:#F2B93E;--thr:#F2667F;--adp:#22525E;--pgi:#6A2A36;--thrb:#6A2639;--fibb:#5E4A1C;--tpob:#1D4A45;--pf3b:#4A3554;--sm:#9C5242;--smn:#7A3A2C;--ifl:#233F57;--ser:#C9AE4C;--bru:#8F7DD6;--liv:#B8644F}
+}
+:root[data-theme="dark"]{--plt:#8592D8;--pltg:#D3D8FF;--mk:#3B4170;--col:#A4CC63;--colL:#34421F;--fib:#F2B93E;--thr:#F2667F;--adp:#22525E;--pgi:#6A2A36;--thrb:#6A2639;--fibb:#5E4A1C;--tpob:#1D4A45;--pf3b:#4A3554;--sm:#9C5242;--smn:#7A3A2C;--ifl:#233F57;--ser:#C9AE4C;--bru:#8F7DD6;--liv:#B8644F}
+.f-plt{fill:var(--plt)}.f-pltg{fill:var(--pltg)}.f-mk{fill:var(--mk)}.f-col{fill:var(--col)}.f-colL{fill:var(--colL)}.f-fib{fill:var(--fib)}.f-thr{fill:var(--thr)}
+.f-sm{fill:var(--sm)}.f-ifl{fill:var(--ifl)}.f-ser{fill:var(--ser)}.f-liv{fill:var(--liv)}.f-bru{fill:var(--bru)}.f-ok{fill:var(--ok)}.f-warn{fill:var(--warn)}
+.box.bx-adp{fill:var(--adp)}.box.bx-pgi{fill:var(--pgi)}.box.bx-thr{fill:var(--thrb)}.box.bx-fib{fill:var(--fibb)}.box.bx-tpo{fill:var(--tpob)}.box.bx-pf3{fill:var(--pf3b)}.box.bx-sur{fill:var(--surf)}
+.box.bx-thr.big{stroke:var(--thr);stroke-width:3}
+.colf{fill:none;stroke:var(--col);stroke-width:3.2;stroke-linecap:round}
+.fibl{fill:none;stroke:var(--fib);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.fibk{stroke:var(--thr);stroke-width:3.4;stroke-linecap:round}
+.smc{fill:var(--sm);stroke:var(--smn);stroke-width:1.2}
+.smn{fill:var(--smn);opacity:.55}
+.endB{fill:var(--mucosa);stroke:var(--deoxy);stroke-width:1}
+.pl{fill:var(--ok);font-weight:700;font-size:20px}.mi{fill:var(--warn);font-weight:700;font-size:20px}
+.inh{stroke:var(--warn);stroke-width:4;stroke-dasharray:9 6;fill:none}
+.arr.red{stroke:var(--warn);marker-end:url(#ahR)}
+.arr.pos{stroke:var(--accent);marker-end:url(#ahP)}
+.arr.thk{stroke-width:3.5}
+.chan{fill:none;stroke:var(--pltg);stroke-width:7;stroke-linecap:round;opacity:.35}
+.actin{stroke:var(--thr);stroke-width:2;fill:none;opacity:.75;stroke-linecap:round}
+.armc{fill:none;stroke:var(--mk);stroke-width:11;stroke-linecap:round}
+.vwf{fill:none;stroke:var(--accent);stroke-width:2.2;stroke-linecap:round}
+.rcp{fill:none;stroke:var(--epo);stroke-width:2;stroke-linecap:round}
+.tw{fill:none;stroke:var(--sm);stroke-width:16;stroke-linecap:round}
+.starb{fill:var(--pgi);opacity:.85}
+.tube{fill:var(--surf);stroke:var(--glass);stroke-width:3}
+.skinp{fill:#F3CDBE;stroke:#E0A994;stroke-width:1.5}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .skinp{fill:#80584C;stroke:#9C6E60}}
+:root[data-theme="dark"] .skinp{fill:#80584C;stroke:#9C6E60}
+.pete{fill:#9E1B3B}
+.shrinkin,.fall,.pulse,.cut{transform-box:fill-box;transform-origin:center}
+.now .shrinkin{animation:shrinkin 2.8s ease-in-out both}
+@keyframes shrinkin{from{transform:scaleX(1.5)}}
+.on .fall{animation:fall 1.6s ease-in infinite}
+@keyframes fall{0%{transform:translateY(-8px);opacity:0}25%{opacity:1}100%{transform:translateY(60px);opacity:0}}
+.on .pulse{animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.12)}}
+.now .cut{animation:cut 1.6s ease-out both}
+@keyframes cut{from{transform:translate(var(--cx,0px),var(--cy,-30px));opacity:0}}
+.halo{paint-order:stroke;stroke:var(--surf);stroke-width:4px;stroke-linejoin:round}
+.on:not(.now) .mig{transform:translate(var(--dx),var(--dy))}
+.tlab{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:20px;padding:20px;align-items:start}
+.tlab>*{min-width:0}
+.tlab svg{width:100%;height:auto;display:block}
+.tsel{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:6px 0 14px}
+.tsel button{border-radius:12px;font-weight:700;text-align:left;padding:10px 12px}
+.tsel button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.clock{font-size:1.4rem;font-weight:700;font-variant-numeric:tabular-nums}
+@media (max-width:880px){.tlab{grid-template-columns:1fr}}
+
+:root{--fch:#C27A00;--cach:#8E3FB0;--kch:#2E5FB8;--nach:#12803C;--atr:#F6D3CF;--atrOn:#EE8F86;--ven:#F1C2BE;--venOn:#E36F66;--myo:#F3D9D6;--srb:#E9DDF6;--paper:#FFF6F5;--grid2:#EEDAD7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fch:#FFC24A;--cach:#D59BFF;--kch:#7FA8FF;--nach:#4ADE80;--atr:#4A2C33;--atrOn:#A5454D;--ven:#55303A;--venOn:#B24B55;--myo:#4B3038;--srb:#3B2F52;--paper:#231A22;--grid2:#3A2A30}}
+:root[data-theme="dark"]{--fch:#FFC24A;--cach:#D59BFF;--kch:#7FA8FF;--nach:#4ADE80;--atr:#4A2C33;--atrOn:#A5454D;--ven:#55303A;--venOn:#B24B55;--myo:#4B3038;--srb:#3B2F52;--paper:#231A22;--grid2:#3A2A30}
+.ax{stroke:var(--mute);stroke-width:1.5}.grid{stroke:var(--grid2);stroke-width:1}
+.thrl{stroke:var(--hl);stroke-width:1.8;stroke-dasharray:7 6}
+.tr{fill:none;stroke:var(--rbc);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.tr.fch{stroke:var(--fch)}.tr.cach{stroke:var(--cach)}.tr.cach2{stroke:var(--cach);opacity:.6}.tr.kch{stroke:var(--kch)}.tr.nach{stroke:var(--nach)}
+.tr.faint{stroke:var(--line);stroke-width:2}.tr.dimtr{stroke:var(--mute);stroke-dasharray:4 5}.tr.inkT{stroke:var(--ink)}.tr.ghostT{stroke:var(--mute);stroke-dasharray:7 6;stroke-width:2}
+.bdg{fill:var(--ink)}.bdg.bf{fill:var(--fch)}.bdg.bc{fill:var(--cach)}.bdg.bc2{fill:var(--cach);opacity:.75}.bdg.bk{fill:var(--kch)}
+.dot{fill:var(--rbc)}.brk{fill:none;stroke:var(--mute);stroke-width:2}
+.paper{fill:var(--paper);stroke:var(--line)}
+.stim{stroke:var(--hl);stroke-width:3}
+.myo{fill:var(--myo);stroke:var(--rbc);stroke-width:1.5}.stri{stroke:var(--rbc);stroke-opacity:.25;stroke-width:2}.disc{fill:var(--rbc);opacity:.7}
+.gapj{fill:var(--hl);stroke:var(--ink);stroke-width:1}
+.pace{fill:var(--atrOn);stroke:var(--rbc);stroke-width:2}
+.ghost{fill:none;stroke:var(--mute);stroke-width:2.2;stroke-dasharray:6 5}.gdot{fill:var(--surf);stroke:var(--mute);stroke-width:2}
+.warnT{fill:var(--warn)}.caT{fill:var(--cach)}
+.bdgT{fill:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .bdgT{fill:#15111B}}
+:root[data-theme="dark"] .bdgT{fill:#15111B}
+.fT{fill:var(--fch)}
+:root{--symp:#E58A9B}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--symp:#FBC4CE}}:root[data-theme="dark"]{--symp:#FBC4CE}
+.tr.symp2{stroke:var(--symp)}
+:root{--depo:#FBE98A;--e1:#F4A340;--e2:#F7C86A;--e3:#FBE3A8;--e4:#FDF1D2;--car:#EEB2A4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--depo:#6E5F1A;--e1:#A9631B;--e2:#8C6C24;--e3:#6E5D33;--e4:#5A5038;--car:#7E4840}}
+:root[data-theme="dark"]{--depo:#6E5F1A;--e1:#A9631B;--e2:#8C6C24;--e3:#6E5D33;--e4:#5A5038;--car:#7E4840}
+.depo{fill:var(--depo)}.hwall{fill:var(--surf)}.hline{fill:none;stroke:var(--ink);stroke-width:2}.hch{fill:none;stroke:var(--ink);stroke-width:1.3;opacity:.75}
+.hsep{fill:none;stroke:var(--ink);stroke-width:1.3;opacity:.75}.vess{fill:var(--surf);stroke:var(--ink);stroke-width:1.5}
+.cond0{fill:none;stroke:var(--hl);stroke-width:3;opacity:.55;stroke-linecap:round}.cond1{fill:none;stroke:var(--hl);stroke-width:4;stroke-linecap:round}
+.cond2{fill:none;stroke:var(--hl);stroke-width:6;stroke-linecap:round}
+.nd{stroke:var(--ink);stroke-width:1}.cond0n{fill:var(--hl);opacity:.6}.cond1n,.cond2n{fill:var(--hl)}.cond2n{stroke-width:2}
+.annl{stroke:var(--clay);stroke-width:12;stroke-linecap:round;opacity:.95}
+.eng{stroke:var(--ink);stroke-width:1.5}.eng.e1{fill:var(--e1)}.eng.e2{fill:var(--e2)}.ecarr{fill:none;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}.ecarr.d{stroke:var(--accent);marker-end:url(#mD)}.ecarr.c{stroke:var(--cach);marker-end:url(#mC)}.ecarr.k{stroke:var(--kch);marker-end:url(#mK)}.ecarr.huge{stroke-width:6}
+.memOn{fill:none;stroke:var(--accent);stroke-width:5;opacity:.75;stroke-linejoin:round}
+.ldot{fill:var(--ink)}.eng.e3{fill:var(--e3)}.eng.e4{fill:var(--e4)}.eng.car{fill:var(--car)}
+.wheel{fill:var(--surf);stroke:var(--ink);stroke-width:2}
+.rail{stroke:var(--mute);stroke-width:2}.trk{stroke:var(--mute);stroke-width:5;stroke-dasharray:4 14;animation:trk linear infinite}
+@keyframes trk{to{stroke-dashoffset:-36}}
+.rqh{margin:0 0 8px;font-weight:700}#rq2{margin-top:-4px}
+@media (prefers-reduced-motion:reduce){.trk{animation:none}}
+
+.race{padding:16px 18px}
+.rq{background:var(--surf2);border-left:4px solid var(--hl);border-radius:0 12px 12px 0;padding:10px 14px;margin-bottom:12px}
+.rq button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lanes{display:grid;gap:10px}
+.lane{display:grid;grid-template-columns:minmax(150px,210px) minmax(0,1fr) 92px;gap:14px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:8px 12px;border-left-width:6px}
+.lane.nor{border-left-color:var(--rbc)}.lane.sym{border-left-color:var(--symp)}.lane.par{border-left-color:var(--kch)}
+.ln b{display:block;line-height:1.25}.ln span{display:block;font-size:.85rem;color:var(--mute);line-height:1.3;margin-top:2px}
+.lcv2{position:relative;height:104px}.lcv2 canvas{position:absolute;inset:0;width:100%;height:100%}
+.lh{display:grid;justify-items:center;line-height:1.1}.lh .cnt{font-size:1.7rem;font-variant-numeric:tabular-nums}.lh span{font-size:.8rem;color:var(--mute)}
+.hb{width:40px;height:38px;transition:transform .12s ease-out}
+.nor .hb path{fill:var(--rbc)}.sym .hb path{fill:var(--symp)}.par .hb path{fill:var(--kch)}
+.hb.beat{transform:scale(1.3)}
+.rctl{margin-top:14px}.rctl select{font:inherit;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--surf);color:var(--ink)}.rclock{font-variant-numeric:tabular-nums;color:var(--mute);min-width:7em}
+.rres{margin-top:16px;background:var(--surf2);border-radius:14px;padding:14px 18px}
+.rres h3{margin:0 0 10px;font-size:1.1rem}.rres p{margin:10px 0 0;max-width:72ch}
+.rrow{display:grid;grid-template-columns:minmax(140px,240px) minmax(0,1fr) 3em;gap:12px;align-items:center;margin:6px 0}
+.rrow span{font-size:.92rem}.rrow b{font-size:1.2rem;text-align:right;font-variant-numeric:tabular-nums}
+.rtrack{height:18px;background:var(--surf);border-radius:9px;overflow:hidden}.rtrack i{display:block;height:100%;border-radius:9px;transition:width 1s ease-out}
+.rrow.nor i{background:var(--rbc)}.rrow.sym i{background:var(--symp)}.rrow.par i{background:var(--kch)}
+.rres .good{color:var(--ok);font-weight:700}.rres .bad{color:var(--warn);font-weight:700}
+@media (max-width:700px){.lane{grid-template-columns:minmax(0,1fr) 70px}.lane .ln{grid-column:1/-1}.rrow{grid-template-columns:1fr 3em}.rrow span{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){.hb{transition:none}.hb.beat{transform:none;opacity:.6}.rtrack i{transition:none}}
+.xdot{fill:var(--surf);stroke-width:2.5;stroke:var(--rbc)}.xdot.symp2{stroke:var(--symp)}.xdot.kch{stroke:var(--kch)}.cT{fill:var(--cach)}.kT{fill:var(--kch)}.nT{fill:var(--nach)}
+.ann{fill:var(--clay);stroke:var(--mute);stroke-width:1.5}
+.xm{stroke:var(--warn);stroke-width:5;stroke-linecap:round;fill:none}
+.beatA{fill:var(--rbc)}.beatV{fill:var(--kch)}
+.atr{fill:var(--atr);stroke:var(--rbc);stroke-width:2}.ven{fill:var(--ven);stroke:var(--rbc);stroke-width:2}
+.atrOn{fill:var(--atrOn);opacity:.85}.venOn{fill:var(--venOn);opacity:.8}
+.sept{stroke:var(--rbc);stroke-width:5;opacity:.5}
+.vc{stroke:var(--mute);stroke-width:12;stroke-linecap:round;opacity:.5}
+.node{fill:var(--hl);stroke:var(--ink);stroke-width:2}
+.lead{stroke:var(--mute);stroke-width:1.2;stroke-dasharray:3 3}
+.cond{fill:none;stroke:var(--hl);stroke-width:6;stroke-linecap:round}
+.pkf{fill:none;stroke:var(--hl);stroke-width:3;stroke-linecap:round}
+.band{fill:var(--hl);opacity:.16}
+.mark{stroke:var(--warn);stroke-width:2.5;stroke-dasharray:5 4}
+.chan{fill:var(--line);stroke:var(--mute);stroke-width:1.5}.chan.open{fill:var(--cach)}
+.cellb{fill:var(--myo);stroke:var(--rbc);stroke-width:2.5}
+.ttub{fill:var(--surf);stroke:var(--rbc);stroke-width:2.5}
+.srb{fill:var(--srb);stroke:var(--cach);stroke-width:2.5}
+.pump{fill:var(--surf);stroke:var(--kch);stroke-width:2.5}
+.arr.ca{stroke:var(--cach)}.arr.kk{stroke:var(--kch)}.arr.huge{stroke:var(--cach);stroke-width:5}
+.box.hotbox{fill:var(--rbc)}
+.stem{stroke:var(--ok);stroke-width:4}.bell{fill:var(--poly);stroke:var(--nuc);stroke-width:1}
+.box.bx-f{fill:var(--surf2);stroke:var(--fch);stroke-width:2.5}.box.bx-c{fill:var(--surf2);stroke:var(--cach);stroke-width:2.5}.box.bx-c2{fill:var(--surf2);stroke:var(--cach);stroke-width:2.5;stroke-dasharray:6 4}.box.bx-k{fill:var(--surf2);stroke:var(--kch);stroke-width:2.5}
+.box.sysb{fill:var(--surf2)}
+.lgrid{display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:18px;padding:18px;align-items:stretch}
+.lctl .lh{font-weight:700;margin:4px 0 8px}
+.lctl .row button[aria-pressed="true"],.lctl .col button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lctl .col{display:flex;flex-direction:column;gap:6px;align-items:stretch}
+.srow{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;font-size:.85rem;color:var(--mute)}.srow input{width:100%;accent-color:var(--accent)}
+.ro2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.ro2>div{background:var(--surf2);border-radius:10px;padding:8px 10px}.ro2 span{display:block;font-size:.8rem;color:var(--mute)}.ro2 b{font-size:1.3rem}.ro2 .w{grid-column:1/-1}.ro2 .w b{font-size:1.05rem}
+.lcv{position:relative;min-height:440px}.lcv canvas{position:absolute;inset:0;width:100%;height:100%}
+.chain2{margin:14px 0 0;padding-left:1.2em}.chain2 li{margin:6px 0}
+.lctl select{font:inherit;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--surf);color:var(--ink)}
+@media (max-width:880px){.lgrid{grid-template-columns:1fr}.lcv{min-height:420px}}
+
+/* ---------- respiratory additions ---------- */
+:root{--lung:#F6C3CD;--lungE:#D45D78;--pleu:#CFE6F7;--pleuE:#4E8FC4;--hide:#EEDFCB;--hideE:#8A6A48;--rum:#DCEBC2;--rumE:#6E9A2E;--bone:#F1E7D3;--boneE:#B09A72;--o2c:#C8203E;--co2c:#5B6AA8;--air:#FFFFFF;--h2o:#9CCBEA}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--lung:#6A3341;--lungE:#E88A9E;--pleu:#1E3448;--pleuE:#7FB6E6;--hide:#3F342A;--hideE:#C29C70;--rum:#34421F;--rumE:#A4CC63;--bone:#4A4234;--boneE:#A8977A;--o2c:#F06A80;--co2c:#9AA8F0;--air:#1F1927;--h2o:#3E6D90}}
+:root[data-theme="dark"]{--lung:#6A3341;--lungE:#E88A9E;--pleu:#1E3448;--pleuE:#7FB6E6;--hide:#3F342A;--hideE:#C29C70;--rum:#34421F;--rumE:#A4CC63;--bone:#4A4234;--boneE:#A8977A;--o2c:#F06A80;--co2c:#9AA8F0;--air:#1F1927;--h2o:#3E6D90}
+.lungf{fill:var(--lung);stroke:var(--lungE);stroke-width:2.5}
+.pleu{fill:var(--pleu);stroke:var(--pleuE);stroke-width:2.5}
+.pleuL{fill:none;stroke:var(--pleuE);stroke-width:3}
+.hide{fill:var(--hide);stroke:var(--hideE);stroke-width:2.5}
+.rum{fill:var(--rum);stroke:var(--rumE);stroke-width:2}
+.bone{fill:var(--bone);stroke:var(--boneE);stroke-width:2}
+.ribL{fill:none;stroke:var(--boneE);stroke-width:7;stroke-linecap:round}
+.diaL{fill:none;stroke:var(--sm);stroke-width:9;stroke-linecap:round}
+.diaG{fill:none;stroke:var(--sm);stroke-width:2.5;stroke-dasharray:6 6;opacity:.7}
+.musF{fill:var(--sm);opacity:.85}
+.musL{stroke:var(--smn);stroke-width:3.5;stroke-linecap:round}
+.musI{stroke:var(--kch);stroke-width:3.5;stroke-linecap:round}
+.airf{fill:var(--air);stroke:var(--line);stroke-width:1.5}
+.o2d{fill:var(--o2c)}.co2d{fill:var(--co2c)}
+.tO2{fill:var(--o2c);font-weight:700}.tCO2{fill:var(--co2c);font-weight:700}
+.trO2{fill:none;stroke:var(--o2c);stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+.trCO2{fill:none;stroke:var(--co2c);stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+.trG{fill:none;stroke:var(--mute);stroke-width:2.5;stroke-dasharray:7 6}
+.arrO{fill:none;stroke:var(--o2c);stroke-width:3;marker-end:url(#ahO)}
+.arrC{fill:none;stroke:var(--co2c);stroke-width:3;marker-end:url(#ahC)}
+.arrK{fill:none;stroke:var(--ink);stroke-width:3.5;marker-end:url(#ahK)}
+.h2o{fill:var(--h2o)}
+.tube{fill:var(--pleu);stroke:var(--pleuE);stroke-width:2.5}
+.ves{fill:none;stroke-width:16;stroke-linecap:round;opacity:.8}
+.vA{stroke:var(--rbc)}.vV{stroke:var(--co2c)}
+.mucus{fill:var(--plasma)}
+.breath,.inflate,.shrink,.slideR,.pushL,.sway{transform-box:fill-box}
+.on .breath{animation:breath 3s ease-in-out infinite;transform-origin:50% 0%}
+@keyframes breath{50%{transform:scale(1.06)}}
+.now .shrink{animation:shrink 2.6s ease-in-out both;transform-origin:var(--ox,50%) var(--oy,30%)}
+@keyframes shrink{from{transform:scale(1.9)}}
+.on .sway{animation:sway 1.4s ease-in-out infinite;transform-origin:center}
+@keyframes sway{50%{transform:translateX(6px)}}
+.on .wave{animation:dash 0.8s linear infinite;stroke-dasharray:6 6}
+.chipT{font-size:13px;font-weight:700}
+.lgrid .lcv{min-height:420px}
+.lres{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:12px}
+.lres>div{background:var(--surf2);border-radius:10px;padding:8px 10px}.lres span{display:block;font-size:.8rem;color:var(--mute)}.lres b{font-size:1.25rem}
+.rng2{display:grid;grid-template-columns:minmax(0,1fr) 5.5em;gap:4px 10px;align-items:center;margin:8px 0;font-size:.95rem}
+.rng2 input{grid-column:1/-1;width:100%;accent-color:var(--accent)}
+.rng2 output{font-weight:700;text-align:right}
+.lnk{margin-top:18px;border-top:1px solid var(--line);padding-top:10px}
+.lnk a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:.95rem}
+.lnk a:hover{background:var(--surf2)}.lnk a.cur{font-weight:700;color:var(--accent)}
+@media (max-width:880px){.lnk{display:flex;gap:6px;overflow-x:auto;border-top:0;padding-top:4px;margin-top:6px}.lnk a{white-space:nowrap;border:1px solid var(--line)}.lnk .grp{display:none}}
+.travel,.fall,.rise{transform-box:view-box}
+.on .travel{animation:travel 5s linear infinite}
+@keyframes travel{from{transform:translateX(60px)}to{transform:translateX(740px)}}
+.on .fall{animation:fall2 1.8s ease-in infinite}
+@keyframes fall2{0%{transform:translateY(-10px);opacity:0}30%{opacity:1}100%{transform:translateY(60px);opacity:0}}
+.on .rise{animation:rise2 1.8s ease-in infinite}
+@keyframes rise2{0%{transform:translateY(10px);opacity:0}30%{opacity:1}100%{transform:translateY(-70px);opacity:0}}
+.ldr{fill:none;stroke:var(--ink);stroke-width:1.3;opacity:.65}
+.ldot{fill:var(--ink)}
+.halo{paint-order:stroke;stroke:var(--surf);stroke-width:5px;stroke-linejoin:round}
+
+.hlr{fill:none;stroke:var(--hl);stroke-width:3.5;stroke-dasharray:7 5;animation:hlp 1.4s ease-in-out infinite}
+@keyframes hlp{50%{stroke-opacity:.35}}
+.flowA,.flowB,.foodP,.mucA{fill:none;stroke-linecap:round;stroke-linejoin:round;animation:dash 1s linear infinite}
+.flowA{stroke:#0B6E78;stroke-width:5;stroke-dasharray:2 12}
+.flowB{stroke:#C62828;stroke-width:5;stroke-dasharray:2 12}
+.foodP{stroke:#D98E04;stroke-width:6;stroke-dasharray:10 8}
+.mucA{stroke:#2E7D57;stroke-width:5;stroke-dasharray:7 6}
+@keyframes dash{to{stroke-dashoffset:-14}}
+@media (prefers-reduced-motion:reduce){.hlr,.flowA,.flowB,.foodP,.mucA{animation:none}}
+
+.onimg .t{fill:#1d1b22}.onimg .halo{stroke:#fff}.onimg .ldr{stroke:#1d1b22}.onimg .ldot{fill:#1d1b22}
+
+.fadein{animation:fi 2.4s ease both}@keyframes fi{from{opacity:0}}
+.recoil{animation:rec 1.6s ease-in-out infinite alternate}@keyframes rec{from{opacity:.35}}
+.airIn{stroke:#1E6F95;stroke-width:7;stroke-dasharray:4 10;stroke-linecap:round;fill:none;animation:dash 1s linear infinite}
+
+.fdown{animation:fd 1.5s linear infinite}@keyframes fd{from{transform:translateY(0)}to{transform:translateY(40px)}}
+@media (prefers-reduced-motion:reduce){.fdown{animation:none}}
+
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <h1>Gas exchange</h1>
+    <p class="lede">Interactive class set: Respiratory system</p>
+    <nav class="nav" id="nav" aria-label="Modules"></nav>
+  </aside>
+  <main>
+    <div class="mhead">
+      <div>
+        <h2 id="mt"></h2>
+        <button id="bTest" class="primary" style="margin-top:12px">Test yourself</button>
+        <p class="ref" id="mref" hidden></p>
+      </div>
+      <div class="row"><button id="bIntro" title="Show what to do and the learning outcomes">Instructions</button><button id="bPresent" aria-pressed="false" title="Hide the module list for projection (Esc to exit)">Present</button></div>
+    </div>
+    <div class="scen" id="scen"></div>
+    <div class="stage" id="stage"></div>
+    <div class="panel" id="panel">
+      <div id="cap" aria-live="polite"></div>
+      <div class="ctrl" id="ctrl">
+        <label class="toggle" title="Hide labels and the explanation until you press Next, so the class can guess first"><input type="checkbox" id="pred"> Predict mode</label>
+        <span class="count stepbtn" id="count"></span>
+        <button id="bBack" class="stepbtn">Back</button>
+        <button id="bPlay" class="stepbtn">Play</button>
+        <button id="bNext" class="primary stepbtn">Next</button>
+      </div>
+    </div>
+    <div class="extra" id="extra"></div>
+    <footer style="margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:.95rem">Created By: <b style="color:var(--ink)">Dr. Khalid Abdul Majeed</b>, Department of Physiology, UVAS</footer>
+  </main>
+</div>
+<div class="modal" id="intro" hidden role="dialog" aria-modal="true" aria-labelledby="introT">
+  <div class="mcard">
+    <p class="mk" id="introN"></p>
+    <h2 id="introT"></h2>
+    <div class="mcols">
+      <section><h3>What to do</h3><ol id="introDo"></ol></section>
+      <section><h3>Intended learning outcomes</h3><p class="lead">By the end, students should be able to:</p><ul id="introLo"></ul></section>
+    </div>
+    <div class="mfoot"><button id="introGo" class="primary">Start</button></div>
+  </div>
+</div>
+<div class="modal" id="quiz" hidden role="dialog" aria-modal="true" aria-labelledby="qT">
+  <div class="mcard">
+    <div class="row" style="justify-content:space-between"><p class="mk" id="qProg"></p><button id="qClose">Close</button></div>
+    <h2 id="qT"></h2>
+    <div id="qBody"></div>
+    <div class="mfoot"><button id="qNext" class="primary">Next question</button></div>
+  </div>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const CAP=s=>String(s).replace(/^([a-z])/,m=>m.toUpperCase());
+const T=(x,y,s,c='',a='')=>`<text x="${x}" y="${y}" class="t ${c}" ${a}>${/nocap/.test(c)?s:CAP(s)}</text>`;
+const R=(cx,cy,r,f='f-rbc',x='')=>`<g class="sh"><circle cx="${cx}" cy="${cy}" r="${r}" class="${f} rim ${x}"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#rbcS)" pointer-events="none"/></g>`;
+const O=(cx,cy,r)=>`<circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#cellS)" pointer-events="none"/>`;
+const CELL=(cx,cy,r,f,nr,nx=0,ny=0)=>`<g class="sh"><circle cx="${cx}" cy="${cy}" r="${r}" class="${f} rim"/>${O(cx,cy,r)}</g>`+(nr?`<circle cx="${cx+nx}" cy="${cy+ny}" r="${nr}" class="f-nuc"/>${O(cx+nx,cy+ny,nr)}${GR(cx+nx,cy+ny,Math.max(3,Math.round(nr/3)),nr*.85,'chr')}`:'');
+const K=(k,inner,attr='')=>`<g data-k="${k}" ${attr}>${inner}</g>`;
+const DEFS=`<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="f-mute"/></marker>
+<linearGradient id="hbg" x1="0" x2="1"><stop offset="0" style="stop-color:var(--baso)"/><stop offset=".45" style="stop-color:var(--poly)"/><stop offset="1" style="stop-color:var(--rbc)"/></linearGradient>
+<radialGradient id="rbcS" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset=".38" stop-color="#fff" stop-opacity=".16"/><stop offset=".62" stop-color="#fff" stop-opacity="0"/><stop offset=".86" stop-color="#000" stop-opacity=".06"/><stop offset="1" stop-color="#000" stop-opacity=".32"/></radialGradient>
+<radialGradient id="cellS" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".26"/></radialGradient>
+<linearGradient id="lumG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--lumen)"/><stop offset=".5" style="stop-color:var(--lumen2)"/><stop offset="1" style="stop-color:var(--lumen)"/></linearGradient>
+<marker id="ahR" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warn)"/></marker><marker id="ahP" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity=".18"/></filter></defs>`;
+const SV=(inner,vb='0 0 800 440',label='Diagram')=>`<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${label}">${DEFS}${inner}</svg>`;
+const BX=o=>`<g ${o.k?`data-k="${o.k}"`:''} ${o.tk?`data-t="${o.tk}"`:''}><rect x="${o.x}" y="${o.y}" width="${o.w}" height="${o.h}" rx="10" class="${o.cls||'box'}"/>${T(o.x+o.w/2,o.y+(o.s?o.h/2-3:o.h/2+5),o.t,'t-c t-b')}${o.s?T(o.x+o.w/2,o.y+o.h/2+15,o.s,'t-c t-s',o.sk?`data-t="${o.sk}"`:''):''}${o.extra||''}</g>`;
+const A=(d,attr='',cls='arr flow')=>`<path d="${d}" class="${cls}" ${attr}/>`;
+
+
+/* ================= respiratory: shared helpers ================= */
+const f1=n=>(+n).toFixed(1);
+const LN=(x1,y1,x2,y2,cls='tick')=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" class="${cls}"/>`;
+const PTH=(fn,t0,t1,X,Y,n=160)=>{let d='';for(let i=0;i<=n;i++){const t=t0+(t1-t0)*i/n;d+=(i?'L':'M')+f1(X(t))+' '+f1(Y(fn(t)));}return d;};
+const GR=(cx,cy,n,r,cls='f-nuc')=>Array.from({length:n},(_,j)=>{const a=j*2.4,d=r*(.25+.6*((j*37)%10)/10);return `<circle cx="${(cx+Math.cos(a)*d).toFixed(1)}" cy="${(cy+Math.sin(a)*d).toFixed(1)}" r="2.3" class="${cls}"/>`}).join('');
+const MK=`<defs><marker id="ahO" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--o2c)"/></marker><marker id="ahC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--co2c)"/></marker><marker id="ahK" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs>`;
+const SVR=(inner,vb='0 0 800 440',label='Diagram')=>SV(MK+inner,vb,label);
+/* a text box with several lines */
+const NOTE=(x,y,w,title,lines,cls='box',k)=>{const h=(title?38:16)+lines.length*19;return `<g ${k?`data-k="${k}"`:''}><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" class="${cls}"/>${title?T(x+14,y+24,title,'t-b'):''}${lines.map((l,i)=>T(x+14,y+(title?46:26)+i*19,l,'t-s'+(i?' nocap':''))).join('')}</g>`;};
+/* moving dots: O2 or CO2 along a line, animated with drift */
+const DOTS=(pts,cls='o2d',anim='drift',r=5)=>pts.map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="${r}" class="${cls} ${anim}" style="animation-delay:${(i*.35).toFixed(2)}s"/>`).join('');
+const CASEBOX=(t,lines)=>`<rect x="20" y="20" width="760" height="${50+lines.length*22}" rx="14" class="box ring"/>${T(40,52,t,'t-b','style="font-size:18px"')}${lines.map((l,i)=>T(40,80+i*22,l,'t-b'+(i?' nocap':''),'style="font-size:15px"')).join('')}`;
+const CHIP=(x,y,txt,cls='box',w)=>{w=w||txt.length*7.6+24;return `<g><rect x="${x}" y="${y}" width="${w}" height="30" rx="15" class="${cls}"/>${T(x+w/2,y+20,txt,'t-c chipT nocap')}</g>`;};
+
+/* live-lab utilities (as in the class sets) */
+let LIVE=0;
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function cfit(cv){const r=cv.getBoundingClientRect(),d=window.devicePixelRatio||1,w=Math.max(1,Math.round(r.width*d)),h=Math.max(1,Math.round(r.height*d));if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;}const c=cv.getContext('2d');c.setTransform(d,0,0,d,0,0);return {c,w:r.width,h:r.height};}
+const FONT=(px,b)=>(b?'700 ':'')+px+'px "Atkinson Hyperlegible", system-ui, sans-serif';
+function liveLoop(my,cv,fn){let last=performance.now();const f=now=>{if(LIVE!==my||!cv.isConnected)return;const dt=Math.min(0.05,(now-last)/1000);last=now;fn(dt);requestAnimationFrame(f);};requestAnimationFrame(f);}
+const segBtns=(id,items,cur)=>`<div class="col" id="${id}">${items.map(([k,l])=>`<button data-v="${k}" aria-pressed="${k===cur}">${l}</button>`).join('')}</div>`;
+const wireSeg=(root,id,cb)=>root.querySelectorAll(`#${id} button`).forEach(b=>b.onclick=()=>{root.querySelectorAll(`#${id} button`).forEach(x=>x.setAttribute('aria-pressed',x===b));cb(b.dataset.v);});
+
+/* ---------- cow drawings reused in several modules ---------- */
+/* lateral thorax of a cow (left side, cranial to the left), viewBox 800x440 */
+const RIBS=rot=>{let g='';for(let i=0;i<13;i++){const xt=190+i*30,yt=82;let xb,yb;if(i<8){xb=170+i*28;yb=336+i*1.3}else{xb=366+(i-7)*38;yb=346-(i-7)*30}g+=`<path d="M${xt} ${yt} Q${xt+30} ${(yt+yb)/2} ${xb} ${yb}" class="ribL" transform="rotate(${rot} ${xt} ${yt})"/>`;}return g;};
+const DIA={rest:'M620 86 C520 100 400 180 380 340',ins:'M620 86 C560 120 470 200 440 340',fins:'M620 86 C580 130 520 210 490 340',fex:'M620 86 C490 90 370 160 350 340'};
+const THORAX=`<path d="M60 80 C170 66 520 60 740 76 L750 310 C660 390 490 402 350 382 C270 372 200 362 140 330 C100 300 70 240 50 190Z" class="hide" opacity=".75"/>
+<path d="M580 120 C660 120 732 160 734 240 C736 320 660 360 540 362 C490 362 450 350 420 340 C490 280 550 200 580 120Z" class="rum"/>${T(612,262,'Rumen and','t-s')}${T(612,280,'abdominal viscera','t-s')}
+<rect x="160" y="64" width="460" height="18" rx="6" class="bone"/>${T(420,56,'Thoracic vertebrae','t-s')}
+<path d="M170 336 L380 346" stroke="var(--boneE)" stroke-width="10" stroke-linecap="round"/>${T(180,368,'Sternum','t-s')}`;
+
+/* ================= Diagrams ================= */
+/* label with leader line: point (px,py) on the structure, label end (tx,ty).
+   a: 'start' text to the right, 'end' text to the left, 'top' text above, 'bottom' text below */
+const LB=(px,py,tx,ty,t,a='start',sub)=>{const dx=a==='start'?6:a==='end'?-6:0,dy=a==='top'?-8:a==='bottom'?18:5,anc=a==='top'||a==='bottom'?'middle':a;
+ return `<g><path d="M${px} ${py} L${tx} ${ty}" class="ldr"/><circle cx="${px}" cy="${py}" r="3.5" class="ldot"/>${T(tx+dx,ty+dy,t,'t-b halo',`text-anchor="${anc}"`)}${sub?T(tx+dx,ty+dy+18,sub,'t-s halo',`text-anchor="${anc}"`):''}</g>`;};
+const LBM=(px,py,tx,ty,lines,a='start')=>{const dx=a==='start'?6:a==='end'?-6:0,anc=a==='top'||a==='bottom'?'middle':a,n=lines.length,y0=a==='top'?ty-8-(n-1)*17:a==='bottom'?ty+18:ty+5-(n-1)*8.5;
+ return `<g><path d="M${px} ${py} L${tx} ${ty}" class="ldr"/><circle cx="${px}" cy="${py}" r="3.5" class="ldot"/>${lines.map((l,i)=>T(tx+dx,y0+i*17,l,'t-b halo'+(i?' nocap':''),`text-anchor="${anc}"`)).join('')}</g>`;};
+const XL=(px,py,tx,ty)=>`<path d="M${px} ${py} L${tx} ${ty}" class="ldr"/><circle cx="${px}" cy="${py}" r="3.5" class="ldot"/>`;
+const ONI=(k,inner)=>K(k,`<g class="onimg">${inner}</g>`);
+
+
+/* ================= Gas exchange ================= */
+const GDEF=`<defs><linearGradient id="bldG" x1="0" x2="1"><stop offset="0" style="stop-color:var(--co2c)"/><stop offset="1" style="stop-color:var(--rbc)"/></linearGradient><linearGradient id="bldR" x1="1" x2="0"><stop offset="0" style="stop-color:var(--co2c)"/><stop offset="1" style="stop-color:var(--rbc)"/></linearGradient><linearGradient id="matG" x1="0" x2="1"><stop offset="0" style="stop-color:var(--rbc)"/><stop offset="1" style="stop-color:var(--deoxy)"/></linearGradient></defs>`;
+const SVG2=(inner,vb='0 0 800 440',label='Diagram')=>SVR(GDEF+inner,vb,label);
+/* smooth curve through points (Catmull-Rom) */
+const CR=pts=>{let d=`M${f1(pts[0][0])} ${f1(pts[0][1])}`;for(let i=0;i<pts.length-1;i++){const p0=pts[Math.max(0,i-1)],p1=pts[i],p2=pts[i+1],p3=pts[Math.min(pts.length-1,i+2)];
+ d+=` C${f1(p1[0]+(p2[0]-p0[0])/6)} ${f1(p1[1]+(p2[1]-p0[1])/6)} ${f1(p2[0]-(p3[0]-p1[0])/6)} ${f1(p2[1]-(p3[1]-p1[1])/6)} ${f1(p2[0])} ${f1(p2[1])}`;}return d;};
+/* coloured value pair */
+const PV=(x,y,o2,co2,a='middle',big)=>`<text x="${x}" y="${y}" text-anchor="${a}" class="t tO2 halo" ${big?'style="font-size:17px"':''}>PO₂ ${o2}</text><text x="${x}" y="${y+(big?21:18)}" text-anchor="${a}" class="t tCO2 halo" ${big?'style="font-size:17px"':''}>PCO₂ ${co2}</text>`;
+const rnd=(n,seed)=>{let s=seed;return Array.from({length:n},()=>{s=(s*9301+49297)%233280;return s/233280;});};
+
+/* ---------- 1a. partial pressure ---------- */
+const MOLS=(()=>{const r=rnd(120,7);let g='';for(let i=0;i<40;i++){const x=70+r[i*3]*270,y=90+r[i*3+1]*230,k=r[i*3+2];g+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${k<.21?7:6}" class="${k<.21?'o2d':'f-mute'}" ${k<.21?'':'opacity=".45"'}/>`;}return g;})();
+const M1A=SVG2(`
+${K('box',`<rect x="50" y="60" width="310" height="280" rx="14" class="box"/>${T(205,48,'Dry atmospheric air','t-c t-b')}${MOLS}
+<g transform="translate(205 372)"><circle cx="-80" cy="0" r="7" class="o2d"/>${T(-68,5,'Oxygen','t-s')}<circle cx="20" cy="0" r="6" class="f-mute" opacity=".45"/>${T(32,5,'Nitrogen','t-s')}</g>`)}
+${K('hit',`<path d="M318 128 L356 120" class="arrK"/><path d="M318 236 L356 242" class="arrK"/><path d="M92 292 L54 300" class="arrK"/><path d="M160 104 L154 64" class="arrK"/>${T(205,404,'Molecules hit the walls: this is the pressure','t-c t-s')}`)}
+${K('ind',NOTE(410,60,370,'Partial pressure',['The pressure exerted by one gas in a mixture','It is independent of the other gases']))}
+${K('bar',`<g transform="translate(410 170)">${T(0,0,'At sea level: 760 mmHg = 1 atmosphere (101.3 kPa)','t-b nocap')}
+<rect x="0" y="16" width="289" height="40" rx="6" class="f-mute" opacity=".45"/><rect x="289" y="16" width="78" height="40" class="o2d"/><rect x="367" y="16" width="3" height="40" class="f-mute"/>
+${T(144,42,'Nitrogen 78%','t-c t-b')}${T(328,42,'O₂ 21%','t-c t-b on-dark nocap')}${T(0,78,'Water vapour, CO₂ and other gases: nearly negligible','t-s')}</g>`)}
+${K('po2',`<rect x="410" y="270" width="370" height="104" rx="12" class="box ring"/>${T(426,298,'PO₂ = 21% of 760 mmHg ≈ 160 mmHg','t-b tO2 nocap')}${T(426,324,'PCO₂ of dry air = 0.34 mmHg','t-b tCO2 nocap')}${T(426,352,'Partial pressure = total pressure × share of the gas','t-s')}`)}
+`,'0 0 800 420','Partial pressures in atmospheric air');
+
+/* ---------- 1b. gas dissolving in water ---------- */
+const SOLP=(x,lab,n,eq)=>{const r=rnd(60,x+3);let air='',wat='',arr='';
+ for(let i=0;i<9;i++)air+=`<circle cx="${f1(x+24+r[i]*190)}" cy="${f1(70+r[i+20]*80)}" r="6" class="o2d"/>`;
+ for(let i=0;i<n;i++)wat+=`<circle cx="${f1(x+24+r[i+40]*190)}" cy="${f1(196+r[(i+7)%60]*84)}" r="6" class="o2d"/>`;
+ if(n&&!eq)arr=`<path d="M${x+70} 150 L${x+76} 192" class="arrO"/><path d="M${x+160} 150 L${x+154} 192" class="arrO"/>`;
+ if(eq)arr=`<path d="M${x+66} 150 L${x+66} 192" class="arrO"/><path d="M${x+170} 192 L${x+170} 150" class="arrO"/>`;
+ return `<rect x="${x}" y="50" width="236" height="130" rx="10" class="airf"/><rect x="${x}" y="180" width="236" height="110" rx="10" class="h2o" opacity=".75"/>${air}${wat}${arr}${T(x+12,72,'Air','t-s')}${T(x+12,280,'Water','t-s')}${T(x+118,318,lab,'t-c t-b')}`;};
+const M1B=SVG2(`
+${K('pa',SOLP(20,'a · Oxygen-free water',0)+T(138,346,'PO₂ in water = 0','t-c t-s nocap'))}
+${K('pb',SOLP(282,'b · O₂ starts to dissolve',4))}
+${K('pc',SOLP(544,'c · Equilibrium',9,1)+`<text x="662" y="346" text-anchor="middle" class="t tO2">PO₂ = 160 mmHg in air and water</text>`)}
+${K('sol',NOTE(20,370,370,'Amount dissolved depends on',['Partial pressure of the gas','Solubility: CO₂ is about 20 × more soluble than O₂']))}
+${K('tmp',NOTE(410,370,370,'Temperature',['Colder water dissolves more gas','Body temperature is nearly constant']))}
+${K('def',`<rect x="20" y="466" width="760" height="40" rx="12" class="box ring"/>${T(400,492,'Gases always diffuse from a higher to a lower partial pressure','t-c t-b')}`)}
+`,'0 0 800 520','Solubility of oxygen in water');
+
+/* ---------- 2a. alveolar air ---------- */
+const ALVD=(cx,cy)=>`<path d="M${cx-16} 24 V${cy-70} M${cx+16} 24 V${cy-70}" stroke="var(--lungE)" stroke-width="3" fill="none"/><rect x="${cx-14}" y="24" width="28" height="${cy-92}" class="airf" stroke="none"/>
+<circle cx="${cx}" cy="${cy}" r="86" class="lungf"/><circle cx="${cx}" cy="${cy}" r="74" style="fill:var(--lumen)"/><rect x="${cx-13}" y="${cy-92}" width="26" height="24" style="fill:var(--lumen)"/>
+<path d="M${cx-130} ${cy+70} C${cx-90} ${cy+150} ${cx+90} ${cy+150} ${cx+130} ${cy+70}" fill="none" stroke="url(#bldG)" stroke-width="22" stroke-linecap="round"/>`;
+const M2A=SVG2(`
+${K('atm',`<rect x="20" y="24" width="150" height="62" rx="10" class="pleu"/>${T(95,44,'Atmospheric air','t-c t-b')}${PV(95,62,'160','0.34')}<path d="M200 30 V96" class="arrK"/>`)}
+${K('alv',`${ALVD(200,220)}${T(200,186,'Alveolar air','t-c t-b')}${PV(200,214,'100','40','middle',1)}${T(200,374,'Pulmonary capillary','t-c t-b')}<path d="M178 290 L172 322" class="arrO"/><path d="M226 322 L232 290" class="arrC"/>`)}
+${K('cyc',`${T(200,400,'Only a small fraction of alveolar air','t-c t-s')}${T(200,417,'is replaced with each breath','t-c t-s nocap')}`)}
+${K('why',NOTE(400,20,380,'Alveolar PO₂ is lower than atmospheric',['O₂ diffuses continuously into the capillaries','Inhaled air is saturated with water vapour','CO₂ entering the alveoli dilutes O₂'],'box'))}
+${K('co2',NOTE(400,130,380,'Alveolar PCO₂ = 40 mmHg',['More than 100 × atmospheric (0.34 mmHg)','CO₂ diffuses in continuously from the capillaries'],'box'))}
+${K('det',NOTE(400,221,380,'Alveolar PO₂ depends on',['PO₂ of atmospheric air','Alveolar ventilation','The body’s O₂ consumption'],'box'))}
+${K('alt',NOTE(400,331,380,'Atmospheric pressure (altitude, weather)',['Large effect on alveolar PO₂','Virtually no effect on alveolar PCO₂'],'box'))}
+`,'0 0 800 430','Partial pressures in alveolar air');
+
+/* ---------- 2b. hyper- and hypoventilation ---------- */
+const GX=v=>110+v*70,GY=p=>380-p*2.4;
+const CO2PTS=[[0.55,110],[0.8,95],[1.3,70],[1.8,55],[2.5,40],[3.5,30],[4.5,24],[6,20]].map(([v,p])=>[GX(v),GY(p)]);
+const O2PTS=[[0.55,30],[0.8,45],[1.3,70],[1.8,85],[2.5,100],[3.5,110],[4.5,116],[6,121]].map(([v,p])=>[GX(v),GY(p)]);
+const M2B=SVG2(`
+${K('hor',`<rect x="${GX(0)}" y="${GY(125)}" width="${GX(2.5)-GX(0)}" height="${GY(0)-GY(125)}" class="f-surf2"/>${T(GX(1.25),GY(6),'Hypoventilation','t-c t-b')}`)}
+${K('hyr',`<rect x="${GX(2.5)}" y="${GY(125)}" width="${GX(6.1)-GX(2.5)}" height="${GY(0)-GY(125)}" class="pleu" stroke="none" opacity=".7"/>${T(GX(4.3),GY(6),'Hyperventilation','t-c t-b')}`)}
+${K('ax',`<path d="M${GX(0)} ${GY(0)} H${GX(6.2)} M${GX(0)} ${GY(0)} V${GY(128)}" class="tick"/>
+${[0,2,4,6].map(v=>`<path d="M${GX(v)} ${GY(0)} v5" class="tick"/><text x="${GX(v)}" y="${GY(0)+20}" text-anchor="middle" class="t t-s">${v}</text>`).join('')}
+${[0,50,100].map(p=>`<path d="M${GX(0)} ${GY(p)} h-5" class="tick"/><text x="${GX(0)-9}" y="${GY(p)+4}" text-anchor="end" class="t t-s">${p}</text>`).join('')}
+${T(GX(3),GY(0)+42,'Alveolar ventilation (L/min)','t-c t-b')}<text x="52" y="${GY(60)}" transform="rotate(-90 52 ${GY(60)})" text-anchor="middle" class="t t-b">Partial pressure in the alveoli (mmHg)</text>`)}
+${K('nrm',`<path d="M${GX(2.5)} ${GY(0)} V${GY(128)}" class="tick" stroke-dasharray="5 4"/><path d="M${GX(0)} ${GY(100)} H${GX(2.5)} M${GX(0)} ${GY(40)} H${GX(2.5)}" class="tick" stroke-dasharray="2 4"/>
+${T(GX(0)+8,GY(100)-6,'100','t-s tO2 nocap')}${T(GX(0)+8,GY(40)-6,'40','t-s tCO2 nocap')}${T(GX(2.5),GY(128)-8,'Normal: 2.5 L/min (25 kg dog)','t-c t-s')}<circle cx="${GX(2.5)}" cy="${GY(100)}" r="5" class="o2d"/><circle cx="${GX(2.5)}" cy="${GY(40)}" r="5" class="co2d"/>`)}
+${K('o2',`<path d="${CR(O2PTS)}" class="trO2"/>${T(GX(5.4),GY(121)-10,'PO₂','tO2 nocap')}`)}
+${K('co2',`<path d="${CR(CO2PTS)}" class="trCO2"/>${T(GX(5.3),GY(20)-12,'PCO₂','tCO2 nocap')}`)}
+${K('hy',NOTE(580,30,205,'Hyperventilation',['Alveolar ventilation ↑','Arterial PCO₂ ↓, PO₂ ↑']))}
+${K('eq',NOTE(580,122,205,'',['New equilibrium:','CO₂ exhaled = CO₂ produced']))}
+${K('ho',NOTE(580,192,205,'Hypoventilation',['Alveolar ventilation ↓','Arterial PCO₂ ↑, PO₂ ↓']))}
+${K('reg',NOTE(580,284,205,'',['Breathing is regulated to keep','PCO₂ as constant as possible']))}
+${K('ex',NOTE(580,354,205,'',['Exercise: ventilation rises,','alveolar PO₂ stays near 100']))}
+`,'0 0 800 440','Effect of alveolar ventilation on alveolar PO₂ and PCO₂');
+
+/* ---------- 2c. case: enclosed space ---------- */
+const ROOM=(n)=>{const r=rnd(100,11);let g='';for(let i=0;i<n;i++)g+=`<circle cx="${f1(70+r[i]*290)}" cy="${f1(160+r[i+40]*190)}" r="5" class="co2d"/>`;return g;};
+const M2C=SVG2(`
+${K('case',CASEBOX('Case: A dog shut in a small space',['A dog has been left in a small, enclosed space for a prolonged period.','Predict what may happen to its PCO₂.']))}
+${K('room',`<rect x="50" y="140" width="330" height="230" rx="14" class="box"/>${T(215,392,'Small, enclosed space','t-c t-b')}${T(215,250,'A dog left here','t-c t-b')}${T(215,274,'for a prolonged period','t-c t-s nocap')}`)}
+${K('n',`<rect x="420" y="140" width="170" height="230" rx="14" class="box"/>${T(505,164,'Normal','t-c t-b')}${T(505,196,'Air','t-c t-s')}<text x="505" y="216" text-anchor="middle" class="t tCO2">PCO₂ 0.34</text><path d="M505 316 V236" class="arrC"/>${T(505,340,'Alveoli','t-c t-s')}<text x="505" y="360" text-anchor="middle" class="t tCO2">PCO₂ 40</text>`)}
+${K('e',`<rect x="610" y="140" width="170" height="230" rx="14" class="box ring"/>${T(695,164,'Enclosed space','t-c t-b')}<text x="695" y="262" text-anchor="middle" class="t warn-t" style="font-size:24px">PCO₂ ↑</text>${T(695,292,'May rise to','t-c t-s')}${T(695,310,'dangerous levels','t-c t-s nocap')}`)}
+${K('ds',NOTE(420,384,360,'',['Increasing the dead space may have a similar effect']))}
+`,'0 0 800 440','Case: an animal in a small enclosed space');
+
+/* ---------- 3a. partial pressure map ---------- */
+const M3A=SVG2(`
+${K('air',`<path d="M386 20 V110 M414 20 V110" stroke="var(--lungE)" stroke-width="3"/><rect x="388" y="20" width="24" height="92" class="airf" stroke="none"/><path d="M394 26 V96" class="arrK"/><path d="M406 96 V30" class="arrK"/>${T(400,16,'Air','t-c t-b')}${PV(370,50,'160','0.34','end')}`)}
+${K('alv',`<circle cx="400" cy="160" r="62" class="lungf"/><circle cx="400" cy="160" r="52" style="fill:var(--lumen)"/><rect x="389" y="96" width="22" height="20" style="fill:var(--lumen)"/>${T(400,150,'Alveolus','t-c t-b')}${PV(400,172,'100','40')}`)}
+${K('pul',`<rect x="243" y="253" width="314" height="34" rx="17" style="fill:url(#bldG)"/>${T(400,275,'Pulmonary capillaries','t-c t-s on-dark')}`)}
+${K('pv',`${PV(250,232,'40','46','end')}<path d="M232 386 V284" class="arrK"/>`)}
+${K('dl',`<path d="M425 214 L470 252" class="arrO"/><path d="M332 252 L374 214" class="arrC"/>${T(482,236,'O₂','tO2 nocap')}${T(316,236,'CO₂','tCO2 nocap')}`)}
+${K('pa',`${PV(552,232,'100','40','start')}<path d="M568 284 V386" class="arrK"/>`)}
+${K('sys',`<rect x="243" y="383" width="314" height="34" rx="17" style="fill:url(#bldG)"/>${T(400,405,'Systemic capillaries','t-c t-s on-dark')}`)}
+${K('sa',PV(552,440,'100','40','start'))}
+${K('cell',`<ellipse cx="400" cy="512" rx="120" ry="30" class="f-mac"/>${T(260,517,'Cell','t-b','text-anchor="end"')}${PV(400,506,'< 40','> 46')}<path d="M440 418 L454 478" class="arrO"/><path d="M350 478 L362 418" class="arrC"/>`)}
+${K('sv',PV(250,440,'40','46','end'))}
+${K('grad',NOTE(20,60,230,'Gradients maintained by',['Cells using O₂ and making CO₂','Ventilation renewing alveolar air']))}
+${K('sm',NOTE(570,60,215,'In the tissues',['PO₂ falls 100 → 40','PCO₂ rises only 40 → 46']))}
+`,'0 0 800 552','Partial pressures of O₂ and CO₂ from air to cells');
+
+/* ---------- 3b. across the barrier ---------- */
+const BARR=`<rect x="40" y="40" width="290" height="110" rx="10" style="fill:var(--lumen)"/>${T(60,70,'Alveolar air','t-b')}
+<rect x="40" y="150" width="290" height="16" class="lungf" stroke="none"/><rect x="40" y="166" width="290" height="5" class="f-mute" opacity=".55"/><rect x="40" y="171" width="290" height="12" style="fill:var(--orth)" opacity=".7"/>
+<rect x="40" y="183" width="290" height="86" rx="6" style="fill:url(#bldG)" opacity=".35"/>${[80,140,200,260].map((x,i)=>`<ellipse cx="${x}" cy="${228+(i%2)*10}" rx="26" ry="14" class="${i<2?'f-deoxy':'f-rbc'}" opacity=".9"/>`).join('')}${T(60,262,'Capillary blood','t-b')}<path d="M90 282 H290" class="arrK"/>${T(190,300,'Blood flow','t-c t-s')}`;
+const GA=x=>575+x*195,GB=p=>300-(p-40)*3.2;
+const M3B=SVG2(`
+${K('wall',BARR)}
+${K('lay',`${LB(316,158,350,124,'Squamous epithelium')}${LB(316,168,350,156,'Basal lamina')}${LB(316,177,350,188,'Capillary endothelium')}`)}
+${K('dim',`<path d="M30 150 V183" stroke="var(--ink)" stroke-width="2"/><path d="M24 150 h12 M24 183 h12" stroke="var(--ink)" stroke-width="2"/><text x="20" y="140" class="t t-b" text-anchor="start">About 0.7 µm</text>`)}
+${K('gr',`<g><path d="M${GA(0)} ${GB(40)} H${GA(1.02)} M${GA(0)} ${GB(40)} V${GB(110)}" class="tick"/>${T(GA(0.5),GB(40)+40,'Distance along the lung capillary','t-c t-b')}${T(GA(0),GB(40)+20,'Start','t-c t-s')}${T(GA(1),GB(40)+20,'End','t-c t-s')}
+${[40,100].map(p=>`<path d="M${GA(0)} ${GB(p)} h-5" class="tick"/><text x="${GA(0)-9}" y="${GB(p)+4}" text-anchor="end" class="t t-s">${p}</text>`).join('')}
+<text x="${GA(0)-40}" y="${GB(70)}" transform="rotate(-90 ${GA(0)-40} ${GB(70)})" text-anchor="middle" class="t t-b">Blood PO₂ (mmHg)</text>
+<path d="M${GA(0)} ${GB(100)} H${GA(1)}" class="tick" stroke-dasharray="3 4"/>${T(GA(1),GB(100)-8,'Alveolar PO₂ 100','t-s tO2','text-anchor="end"')}
+<path d="${CR([[GA(0),GB(40)],[GA(.12),GB(72)],[GA(.28),GB(92)],[GA(.45),GB(99.5)],[GA(.5),GB(100)]])} H${GA(1)}" class="trO2"/></g>`)}
+${K('half',`<path d="M${GA(.5)} ${GB(40)} V${GB(100)}" class="tick" stroke-dasharray="5 4"/>${T(GA(.5),GB(40)+58,'Rest: complete halfway along','t-c t-b tO2')}`)}
+${K('bron',NOTE(40,330,330,'Bronchial arteries',['A separate supply of arterial blood','brings O₂ and nutrients to the lung tissue']))}
+`,'0 0 800 420','The barrier between alveolar air and blood');
+
+/* ---------- 4a. factors ---------- */
+const M4A=SVG2(`
+<rect x="30" y="30" width="440" height="110" rx="10" style="fill:var(--lumen)"/>${T(46,58,'Alveolar air','t-b')}
+<rect x="30" y="140" width="440" height="10" class="lungf" stroke="none"/><rect x="30" y="150" width="440" height="4" class="f-mute" opacity=".55"/><rect x="30" y="154" width="440" height="8" style="fill:var(--orth)" opacity=".7"/>
+<rect x="30" y="162" width="440" height="70" rx="6" style="fill:url(#bldG)" opacity=".4"/>${T(46,222,'Capillary blood','t-b')}<path d="M300 222 H440" class="arrK"/>
+${K('pp',`<path d="M140 86 V196" class="arrO"/><text x="152" y="96" class="t tO2 t-b">PO₂ 100</text><text x="152" y="204" class="t tO2 t-b">PO₂ 40</text><circle cx="120" cy="66" r="13" style="fill:var(--ink)"/><text x="120" y="71" text-anchor="middle" class="t t-b" style="fill:var(--bg)">1</text>`)}
+${K('sol',`<path d="M300 200 V90" class="arrC" style="stroke-width:6"/><text x="314" y="110" class="t tCO2 t-b">CO₂</text><text x="314" y="128" class="t tCO2 t-s">about 20 × faster</text><circle cx="280" cy="66" r="13" style="fill:var(--ink)"/><text x="280" y="71" text-anchor="middle" class="t t-b" style="fill:var(--bg)">2</text>`)}
+${K('area',`<rect x="30" y="250" width="440" height="30" rx="15" style="fill:url(#bldG)" opacity=".4"/>${T(250,270,'Capillaries closed at rest open: more area','t-c t-s')}<circle cx="490" cy="265" r="13" style="fill:var(--ink)"/><text x="490" y="270" text-anchor="middle" class="t t-b" style="fill:var(--bg)">3</text>`)}
+${K('dist',`<path d="M478 140 V162" stroke="var(--ink)" stroke-width="2"/><path d="M472 140 h12 M472 162 h12" stroke="var(--ink)" stroke-width="2"/><circle cx="490" cy="120" r="13" style="fill:var(--ink)"/><text x="490" y="125" text-anchor="middle" class="t t-b" style="fill:var(--bg)">4</text>`)}
+${K('time',`<path d="M30 316 H470" class="tick"/><path d="M30 310 v12 M250 304 v24 M470 310 v12" class="tick"/><rect x="30" y="310" width="220" height="12" class="o2d" opacity=".55"/>${T(140,346,'Rest: done by halfway','t-c t-s')}${T(360,346,'Spare capacity','t-c t-s')}<circle cx="490" cy="316" r="13" style="fill:var(--ink)"/><text x="490" y="321" text-anchor="middle" class="t t-b" style="fill:var(--bg)">5</text>`)}
+${K('all',`<rect x="30" y="372" width="440" height="44" rx="12" class="box ring"/>${T(250,394,'Gas exchange in lungs and tissues','t-c t-b')}${T(250,410,'occurs entirely by diffusion','t-c t-s nocap')}`)}
+${K('l1',NOTE(520,20,265,'1  Partial pressure difference',['Bigger difference → faster']))}
+${K('l2',NOTE(520,90,265,'2  Solubility',['CO₂ about 20 × more soluble than O₂']))}
+${K('l3',NOTE(520,160,265,'3  Surface area',['Open capillaries ↑, emphysema ↓']))}
+${K('l4',NOTE(520,230,265,'4  Diffusion distance',['About 0.7 µm; oedema lengthens it']))}
+${K('l5',NOTE(520,300,265,'5  Contact time',['At rest, complete by halfway along']))}
+${K('co2',NOTE(520,370,265,'Impaired diffusion',['CO₂ is affected far less than O₂']))}
+`,'0 0 800 440','Factors affecting the rate of diffusion');
+
+/* ---------- 4b. exercise ---------- */
+const CAPS=(x0,open)=>[0,1,2].map(i=>{const y=240+i*26,o=open||i===0;return o?`<rect x="${x0+33}" y="${y-7}" width="274" height="14" rx="7" style="fill:url(#bldG)"/>`:`<path d="M${x0+40} ${y} H${x0+300}" stroke="var(--line)" stroke-width="10" stroke-linecap="round" stroke-dasharray="3 8"/>`;}).join('');
+const ALVS=(x0)=>`<circle cx="${x0+170}" cy="150" r="58" class="lungf"/><circle cx="${x0+170}" cy="150" r="48" style="fill:var(--lumen)"/>`;
+const M4B=SVG2(`
+${K('rest',`<rect x="20" y="20" width="370" height="300" rx="14" class="box"/>${T(205,46,'Rest','t-c t-b')}${ALVS(35)}${CAPS(35,0)}${T(205,312,'Some capillaries closed','t-c t-s')}`)}
+${K('rn',NOTE(20,336,370,'',['Exchange complete halfway along the capillary']))}
+${K('ex',`<rect x="410" y="20" width="370" height="300" rx="14" class="box ring"/>${T(595,46,'Intense exercise','t-c t-b')}${ALVS(425)}${T(595,227,'Cardiac output 4–8 × rest','t-c t-s')}`)}
+${K('e2',`${CAPS(425,1)}${T(595,312,'Closed capillaries open: more area','t-c t-s')}`)}
+${K('e3',NOTE(410,336,370,'',['Whole capillary length used; deeper breaths','shorten the diffusion distance']))}
+${K('e5',`<path d="M595 92 V70" class="arrK"/>${T(612,86,'More ventilation','t-s')}${T(595,156,'Steeper gradient','t-c t-b tO2')}`)}
+${K('e6',`<rect x="20" y="400" width="760" height="34" rx="12" class="box ring"/>${T(400,423,'Most mammals: blood leaving the lungs still has PO₂ about 100 mmHg','t-c t-b')}`)}
+`,'0 0 800 440','Gas exchange in the lungs during exercise');
+
+/* ---------- 4c. case: racehorse ---------- */
+const WALL=(x,oed)=>`<rect x="${x}" y="150" width="340" height="80" rx="8" style="fill:var(--lumen)"/>${T(x+16,176,'Alveolar air','t-b')}
+<rect x="${x}" y="230" width="340" height="12" class="lungf" stroke="none"/>${oed?`<rect x="${x}" y="242" width="340" height="44" class="h2o" opacity=".8"/>${T(x+170,270,'Fluid (oedema)','t-c t-b')}`:''}
+<rect x="${x}" y="${oed?286:242}" width="340" height="10" style="fill:var(--orth)" opacity=".7"/><rect x="${x}" y="${oed?296:252}" width="340" height="70" rx="6" style="fill:url(#bldG)" opacity=".35"/>${T(x+16,oed?356:312,'Capillary blood','t-b')}
+<path d="M${x+300} 232 V${oed?294:250}" stroke="var(--ink)" stroke-width="2"/><path d="M${x+294} 232 h12 M${x+294} ${oed?294:250} h12" stroke="var(--ink)" stroke-width="2"/>`;
+const M4C=SVG2(`
+${K('case',CASEBOX('Case: A racehorse in a hard gallop',['A Thoroughbred racehorse has its arterial PO₂ measured at rest and during a hard gallop.','During the gallop it is lower than at rest. Predict why.']))}
+${K('n',`${WALL(30,0)}${T(200,140,'Normal barrier: about 0.7 µm','t-c t-b')}`)}
+${K('oe',`${WALL(430,1)}${T(600,140,'Lung oedema: longer distance','t-c t-b warn-t')}`)}
+${K('obs',NOTE(30,380,740,'',['Full-blooded horses and greyhounds: arterial PO₂ is lower in hard exertion than at rest (reason uncertain)']))}
+`,'0 0 800 440','Case: lung oedema in a racehorse');
+
+/* ---------- 4d. case: emphysema ---------- */
+const CLUS=(cx,cy,emp)=>{if(!emp){let g='';const r=rnd(40,5);for(let i=0;i<14;i++){const a=i*0.9,d=18+((i*13)%5)*11;g+=`<circle cx="${f1(cx+Math.cos(a)*d)}" cy="${f1(cy+Math.sin(a)*d*.8)}" r="17" class="lungf"/><circle cx="${f1(cx+Math.cos(a)*d)}" cy="${f1(cy+Math.sin(a)*d*.8)}" r="11" style="fill:var(--lumen)"/>`;}return g;}
+ return `<path d="M${cx-70} ${cy-20} C${cx-70} ${cy-70} ${cx-10} ${cy-72} ${cx} ${cy-30} C${cx+20} ${cy-80} ${cx+80} ${cy-60} ${cx+76} ${cy-6} C${cx+90} ${cy+40} ${cx+40} ${cy+70} ${cx} ${cy+50} C${cx-40} ${cy+76} ${cx-82} ${cy+40} ${cx-70} ${cy-20}Z" class="lungf"/><path d="M${cx-60} ${cy-18} C${cx-60} ${cy-58} ${cx-12} ${cy-60} ${cx} ${cy-20} C${cx+20} ${cy-68} ${cx+70} ${cy-50} ${cx+66} ${cy-6} C${cx+78} ${cy+34} ${cx+38} ${cy+58} ${cx} ${cy+40} C${cx-38} ${cy+64} ${cx-72} ${cy+34} ${cx-60} ${cy-18}Z" style="fill:var(--lumen)"/>`;};
+const M4D=SVG2(`
+${K('case',CASEBOX('Case: A horse with long-standing heaves',['A horse has had heaves (COPD) for years. Its expiration now depends on muscle contractions.','Predict what has happened to its alveoli and to gas exchange.']))}
+${K('n',`<path d="M200 140 V176" stroke="var(--lungE)" stroke-width="10"/>${CLUS(200,250,0)}${T(200,350,'Normal alveoli','t-c t-b')}${T(200,370,'Large total surface area','t-c t-s')}`)}
+${K('e',`<path d="M600 140 V180" stroke="var(--lungE)" stroke-width="10"/>${CLUS(600,250,1)}${T(600,350,'Emphysema','t-c t-b warn-t')}${T(600,370,'Alveoli fused: less area for diffusion','t-c t-s')}`)}
+${K('r',`<path d="M300 250 H480" class="arrK"/>${T(390,238,'High airway resistance','t-c t-s')}${T(390,272,'raises pressure in the lungs','t-c t-s')}`)}
+${K('c',NOTE(30,390,740,'',['Advanced cases: severe O₂ deficiency in the tissues; PCO₂ rises (respiratory acidosis)']))}
+`,'0 0 800 450','Case: emphysema');
+
+/* ---------- 5a. ventilation and perfusion ---------- */
+const UNIT=(cx,cy,o)=>{o=o||{};const air=o.low?'3':'12',flowW=o.con?5:16;
+ return `<path d="M${cx+44} ${cy-100} L${cx+12} ${cy-50}" stroke="var(--lungE)" stroke-width="26" stroke-linecap="round"/><path d="M${cx+44} ${cy-100} L${cx+12} ${cy-50}" stroke="var(--lumen)" stroke-width="20" stroke-linecap="round"/>
+<circle cx="${cx}" cy="${cy}" r="48" class="lungf"/><circle cx="${cx}" cy="${cy}" r="40" style="fill:var(--lumen)"/>
+<path d="M${cx+40} ${cy-108} L${cx+22} ${cy-66}" stroke="var(--co2c)" stroke-width="${o.low?2:4}" ${o.low?'stroke-dasharray="4 4"':''} marker-end="url(#ahC)"/>
+<path d="M${cx-96} ${cy+20} C${cx-60} ${cy+86} ${cx+60} ${cy+86} ${cx+96} ${cy+20}" fill="none" stroke="url(#bldG)" stroke-width="${o.con?8:16}" stroke-linecap="round" ${o.con?'stroke-dasharray="6 5"':''}/>
+<path d="M${cx-120} ${cy-4} L${cx-98} ${cy+16}" class="arrK" ${o.con?'stroke-dasharray="4 4" style="stroke-width:2"':o.more?'style="stroke-width:5"':''}/>
+<path d="M${cx-12} ${cy+18} L${cx-16} ${cy+56}" class="arrO" ${o.low?'stroke-dasharray="3 4"':''}/><path d="M${cx+16} ${cy+56} L${cx+12} ${cy+18}" class="arrC" ${o.low?'stroke-dasharray="3 4"':''}/>
+${o.low?`<text x="${cx}" y="${cy-6}" text-anchor="middle" class="t tO2">PO₂ ↓</text><text x="${cx}" y="${cy+12}" text-anchor="middle" class="t tCO2">PCO₂ ↑</text>`:''}`;};
+const M5A=SVG2(`
+${K('aT',T(270,236,'a  Two regions, both normal','t-c t-b'))}
+${K('aL',UNIT(150,134))}${K('aR',UNIT(400,134))}
+${K('bT',T(270,466,'b  Right region poorly ventilated','t-c t-b'))}
+${K('bL',UNIT(150,360,{more:1}))}${K('bR',UNIT(400,360,{low:1}))}
+${K('bC',`${LBM(304,380,238,300,['Arteriole','constricts'],'start')}`)}
+${K('def',NOTE(560,20,225,'V/Q ratio',['Ventilation (V) ÷ blood flow (Q)','Should be right in all alveoli']))}
+${K('quad',NOTE(560,112,225,'Healthy quadrupeds',['Well matched at rest','and during exercise']))}
+${K('hvc',NOTE(560,204,225,'Hypoxic vasoconstriction',['Low PO₂, high PCO₂ near the','arterioles → they constrict;','blood goes to ventilated regions']))}
+${K('co2',NOTE(560,315,225,'',['CO₂ exchange resists mismatch:','CO₂ diffuses more rapidly']))}
+${K('big',NOTE(560,385,225,'',['Large mismatch: PCO₂ rises','(respiratory acidosis)']))}
+`,'0 0 800 480','Matching ventilation and perfusion');
+
+/* ---------- 5b. case: brisket disease ---------- */
+const FB=(k,x,y,w,t,s,cls)=>K(k,BX({x,y,w,h:56,t,s,cls}));
+const M5B=SVG2(`
+${K('case',CASEBOX('Case: Cattle on high mountain pasture',['Cattle are kept on pasture above 2300 m. Some show increased breathing at rest, dyspnoea and','weakness on moderate exertion, and a swelling of the brisket. Predict the cause.']))}
+${FB('b1',30,140,220,'High altitude','above 2200–2300 m')}
+${K('a1',`<path d="M252 168 H286" class="arrK"/>`)}
+${FB('b2',290,140,220,'Low alveolar PO₂','')}
+${K('a2',`<path d="M512 168 H546" class="arrK"/>`)}
+${FB('b3',550,140,230,'Widespread','pulmonary vasoconstriction')}
+${K('a3',`<path d="M665 198 V236" class="arrK"/>`)}
+${FB('b4',550,240,230,'Pulmonary hypertension','','box sysb')}
+${K('a6',`<path d="M360 198 L190 236" class="arrK"/>`)}
+${FB('b6',30,240,220,'More erythrocytes','blood more viscous')}
+${K('a7',`<path d="M252 268 H546" class="arrK"/>${T(400,260,'Adds resistance in the lungs','t-c t-s')}`)}
+${K('a4',`<path d="M665 298 V336" class="arrK"/>`)}
+${FB('b5',550,340,230,'Right ventricle','works harder')}
+${K('a5',`<path d="M548 368 H514" class="arrK"/>`)}
+${FB('b7',290,340,220,'Right-sided heart failure','','box sysb')}
+${K('a8',`<path d="M288 368 H254" class="arrK"/>`)}
+${FB('b8',30,340,220,'Oedema of the brisket','spreads to other parts')}
+${K('n1',NOTE(30,420,370,'May intensify it',['Locoweeds (swainsonine)','Effort of grazing sparse high pasture']))}
+${K('n2',NOTE(410,420,370,'Species',['Cattle are particularly susceptible','Horses, sheep and goats can be affected']))}
+`,'0 0 800 520','Case: brisket disease');
+
+/* ---------- 6a. placenta ---------- */
+const M6A=SVG2(`
+${K('mat',`<rect x="30" y="90" width="560" height="60" rx="30" style="fill:url(#matG)"/>${T(40,80,'Maternal blood','t-b')}<path d="M150 120 H470" fill="none" stroke="#fff" stroke-width="3"/><path d="M470 112 L486 120 L470 128Z" fill="#fff"/>`)}
+${K('fet',`<rect x="40" y="150" width="540" height="14" class="f-mac"/>${T(590,162,'Placental barrier','t-b')}<rect x="38" y="172" width="544" height="44" rx="22" class="f-poly" opacity=".85"/>${T(40,240,'Fetal capillary','t-b')}`)}
+${K('dif',`${[140,260,380,480].map(x=>`<path d="M${x} 136 V176" class="arrO"/>`).join('')}${[200,320,430].map(x=>`<path d="M${x} 178 V138" class="arrC"/>`).join('')}${T(590,190,'O₂ and CO₂ diffuse','t-s')}`)}
+${K('fall',`${T(200,64,'PO₂ high','tO2')}${T(560,64,'PO₂ lower','tO2','text-anchor="end"')}<path d="M272 59 H470" class="arrO"/>`)}
+${K('tr',NOTE(40,280,360,'Transport across the placenta',['O₂ and CO₂: simple diffusion','Glucose: facilitated diffusion','Amino acids: active transport']))}
+${K('cmp',NOTE(420,280,360,'Lungs versus placenta',['Alveolar PO₂: nearly constant','Maternal PO₂: falls along the vessel','This limits O₂ uptake by the fetus']))}
+`,'0 0 800 400','Gas exchange in the placenta');
+
+/* ---------- 6b. fetal adaptations ---------- */
+const M6B=SVG2(`
+${K('ttl',`<rect x="20" y="20" width="760" height="44" rx="12" class="box ring"/>${T(400,48,'The fetus is adapted to a relatively low PO₂','t-c t-b')}`)}
+${K('h1',NOTE(20,84,240,'1  Higher O₂ affinity',['Haemoglobin binds O₂ more readily','e.g. fetal haemoglobin of ruminants']))}
+${K('h1b',NOTE(20,184,240,'Pigs and horses',['No fetal haemoglobin, but a','low level of 2,3-DPG']))}
+${K('h2',NOTE(280,84,240,'2  More haemoglobin',['Per unit volume of blood:','humans; also lambs and calves']))}
+${K('h3',NOTE(540,84,240,'3  Higher cardiac output',['Relative to body mass,','much higher than in adults']))}
+${K('bth',`<rect x="20" y="290" width="760" height="70" rx="12" class="box"/>${T(40,318,'After birth','t-b')}${T(40,342,'A high alveolar PO₂ keeps O₂ supply adequate while fetal erythrocytes are replaced','t-s')}`)}
+`,'0 0 800 380','Fetal adaptations for O₂ uptake');
+
+/* ---------- 3c. fill in the map ---------- */
+const MAPSITES=[
+ {k:'air',n:'Atmospheric air',x:370,y:50,an:'end',v:0,hint:'Dry atmospheric air: 21% of 760 mmHg is O₂, and it contains very little CO₂.'},
+ {k:'alv',n:'Alveolar air',x:400,y:172,an:'middle',v:1,hint:'O₂ continuously diffuses out of the alveoli and CO₂ diffuses in.'},
+ {k:'pv',n:'Blood arriving at the lungs',x:250,y:232,an:'end',v:2,hint:'Oxygen-poor blood pumped out of the right ventricle.'},
+ {k:'pa',n:'Blood leaving the lungs',x:552,y:232,an:'start',v:1,hint:'Blood leaves the lungs with the same partial pressures as alveolar air.'},
+ {k:'sv',n:'Blood leaving the tissues',x:250,y:440,an:'end',v:2,hint:'Venous blood has about the same partial pressures as the interstitial fluid.'},
+ {k:'cell',n:'Cell',x:400,y:506,an:'middle',v:3,hint:'Cells continuously consume O₂ and produce CO₂.'}];
+const MAPVALS=[['160','0.34'],['100','40'],['40','46'],['< 40','> 46']];
+const MAPBASE=`<path d="M386 20 V110 M414 20 V110" stroke="var(--lungE)" stroke-width="3"/><rect x="388" y="20" width="24" height="92" class="airf" stroke="none"/>${T(400,16,'Air','t-c t-b')}
+<circle cx="400" cy="160" r="62" class="lungf"/><circle cx="400" cy="160" r="52" style="fill:var(--lumen)"/><rect x="389" y="96" width="22" height="20" style="fill:var(--lumen)"/>${T(400,138,'Alveolus','t-c t-b')}
+<rect x="243" y="253" width="314" height="34" rx="17" style="fill:url(#bldG)"/>${T(400,275,'Pulmonary capillaries','t-c t-s on-dark')}<path d="M232 386 V284" class="arrK"/><path d="M568 284 V386" class="arrK"/>
+<rect x="243" y="383" width="314" height="34" rx="17" style="fill:url(#bldG)"/>${T(400,405,'Systemic capillaries','t-c t-s on-dark')}
+<ellipse cx="400" cy="512" rx="120" ry="30" class="f-mac"/>${T(260,517,'Cell','t-b','text-anchor="end"')}`;
+function buildMapEx(stage,extra){
+  const done={};let cur=0;
+  const box=s=>{const w=120,x=s.an==='end'?s.x-w:s.an==='start'?s.x:s.x-w/2;return {x,y:s.y-16,w,h:40};};
+  stage.innerHTML=`<div style="padding:14px 16px;display:grid;gap:10px">
+   <svg id="mxSv" viewBox="0 0 800 552" style="width:100%;max-height:62vh;height:auto" role="img" aria-label="Partial pressure map to fill in"></svg>
+   <div id="mxQ" style="font-size:1.1rem;font-weight:700"></div>
+   <div id="mxO" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+   <div id="mxF" class="ask" style="min-height:1.6em"></div>
+   <div style="display:flex;gap:10px;align-items:center"><span id="mxS" class="t-s" style="color:var(--mute)"></span><button id="mxR" type="button">Start again</button></div></div>`;
+  extra.innerHTML=`<p class="note">Click a box with a question mark, or work through them in order. Choose the PO₂ and PCO₂ (mmHg) for each site at rest.</p>`;
+  const draw=()=>{let s=GDEF+MAPBASE;
+    MAPSITES.forEach((st,i)=>{const b=box(st);
+      if(done[st.k])s+=PV(st.x,st.y,MAPVALS[st.v][0],MAPVALS[st.v][1],st.an);
+      else s+=`<g data-i="${i}" style="cursor:pointer"><rect x="${b.x}" y="${b.y}" width="${b.w}" height="${b.h}" rx="8" fill="var(--surf)" stroke="${i===cur?'var(--hl)':'var(--line)'}" stroke-width="${i===cur?3:1.5}" stroke-dasharray="${i===cur?'':'5 4'}"/><text x="${b.x+b.w/2}" y="${b.y+26}" text-anchor="middle" class="t t-b">?</text></g>`;});
+    const sv=$('#mxSv');sv.innerHTML=s;
+    sv.querySelectorAll('g[data-i]').forEach(g=>g.onclick=()=>{cur=+g.dataset.i;$('#mxF').innerHTML='';draw();});
+    const n=Object.keys(done).length;$('#mxS').textContent=`${n} of ${MAPSITES.length} filled in`;
+    if(n===MAPSITES.length){$('#mxQ').textContent='Map complete.';$('#mxO').innerHTML='';return;}
+    if(done[MAPSITES[cur].k])cur=MAPSITES.findIndex(x=>!done[x.k]);
+    const st=MAPSITES[cur];$('#mxQ').textContent=`${st.n}: which PO₂ and PCO₂?`;
+    $('#mxO').innerHTML=MAPVALS.map((v,i)=>`<button type="button" data-v="${i}">PO₂ ${v[0]} · PCO₂ ${v[1]}</button>`).join('');
+    $('#mxO').querySelectorAll('button').forEach(bt=>bt.onclick=()=>{
+      if(+bt.dataset.v===st.v){done[st.k]=1;$('#mxF').innerHTML=`<b style="color:var(--ok)">Correct.</b> ${st.hint}`;draw();}
+      else $('#mxF').innerHTML=`<b style="color:var(--rbc)">Not quite.</b> Hint: ${st.hint}`;});
+    // also redraw highlight without resetting feedback
+    const g=sv.querySelector(`g[data-i="${cur}"] rect`);if(g){g.setAttribute('stroke','var(--hl)');}
+  };
+  $('#mxR').onclick=()=>{for(const k in done)delete done[k];cur=0;$('#mxF').innerHTML='';draw();};
+  draw();
+}
+
+const SET_TITLE='Gas exchange';
+
+const MODS=[
+{id:'gases',g:'Gases and alveolar air',title:'Physical principles of gases',scen:{
+ pp:{label:'Partial pressure',svg:M1A,steps:[
+  {on:['box','hit'],cap:'All gas molecules are in continuous motion. In a container they repeatedly collide with the wall, and these collisions exert pressure.'},
+  {on:['ind'],cap:'Gas molecules of different sizes have identical kinetic energy, so each exerts the same pressure. The total pressure of a gas mixture is therefore set by the total number of gas molecules per unit volume. The pressure exerted by one gas in a mixture, its partial pressure, is independent of the other gases.',q:'What determines the total pressure of a gas mixture?',o:['The total number of gas molecules per unit volume','The size of the largest molecules','The number of oxygen molecules only','The mass of the heaviest gas'],a:'Molecules of different sizes have identical kinetic energy, so each one exerts the same pressure.'},
+  {on:['bar'],cap:'Dry atmospheric air contains 78% nitrogen and 21% oxygen, with nearly negligible water vapour, CO₂ and other gases. At sea level atmospheric pressure averages 760 mmHg (101.3 kPa), which is defined as one atmosphere. It varies slightly with high and low pressure weather.'},
+  {on:['po2'],cap:'The partial pressure of a gas is calculated from the total pressure and the share of the gas in the mixture. Oxygen makes up 21% of the air, so PO₂ in dry air at sea level is 160 mmHg. PCO₂ in dry atmospheric air is only 0.34 mmHg.',q:'What is the PO₂ of dry atmospheric air at sea level?',o:['160 mmHg','760 mmHg','100 mmHg','21 mmHg'],a:'21% of 760 mmHg is about 160 mmHg.'}]},
+ sol:{label:'Gases dissolving in water',svg:M1B,steps:[
+  {on:['pa'],cap:'Air comes into contact with oxygen-free water.'},
+  {off:['pa'],on:['pb'],cap:'Some O₂ molecules collide with the water surface and dissolve. Dissolved molecules can also move back into the gas phase.'},
+  {off:['pb'],on:['pc'],cap:'At equilibrium, as many O₂ molecules dissolve per unit time as leave the water. The number dissolved is then constant, and PO₂ is the same in the water as in the air: 160 mmHg.',q:'At equilibrium between air and water, how does PO₂ in the water compare with PO₂ in the air?',o:['It is the same','It is lower','It is higher','It is zero'],a:'As many molecules dissolve as leave the water, so the partial pressures are equal.'},
+  {on:['pa','pb','sol'],cap:'The amount of gas dissolved at equilibrium depends on its partial pressure and on its solubility. The higher the partial pressure, the more molecules dissolve. CO₂ is about 20 times more soluble in water than O₂.',q:'Which gas is more soluble in water?',o:['CO₂, about 20 times more than O₂','O₂, about 20 times more than CO₂','Both are equally soluble','Neither dissolves in water'],a:'Solubility depends on the chemical properties of the gas molecules.'},
+  {on:['tmp'],cap:'The solubility of gases increases when water temperature falls. Body temperature is nearly constant, so the amount of each gas that dissolves in blood is set almost entirely by its partial pressure.'},
+  {on:['def'],cap:'Dissolved gas exerts no detectable pressure, but its partial pressure is defined as the pressure in an imaginary gas phase in diffusion equilibrium with the liquid. Gases always diffuse from a region of higher to a region of lower partial pressure.',q:'In which direction does a gas diffuse?',o:['From higher to lower partial pressure','From lower to higher partial pressure','Always from liquid into gas','Always from gas into liquid'],a:'Diffusion of a gas requires a difference in partial pressure.'}]}}},
+
+{id:'alv',g:'Gases and alveolar air',title:'Alveolar air',scen:{
+ ap:{label:'Gas pressures in the alveoli',svg:M2A,steps:[
+  {on:['atm','alv'],cap:'Inhaled air reaches the alveoli. At sea level, alveolar PO₂ is normally 100 mmHg (13.3 kPa), compared with 160 mmHg in dry atmospheric air.'},
+  {on:['why'],cap:'Alveolar PO₂ is always lower than atmospheric PO₂ because O₂ continuously diffuses from the alveoli into the pulmonary capillaries. Inhaled air is also saturated with water vapour in the airways, which dilutes the other gases, and CO₂ entering the alveoli dilutes the O₂.',q:'Why is alveolar PO₂ lower than atmospheric PO₂?',o:['O₂ diffuses into the blood, and water vapour and CO₂ dilute it','The alveoli contain no nitrogen','Surfactant absorbs O₂','The airways cool the air'],a:'Removal of O₂ and dilution by water vapour and CO₂ all lower alveolar PO₂.'},
+  {on:['co2'],cap:'Alveolar PCO₂ is normally 40 mmHg (5.3 kPa), more than 100 times higher than in atmospheric air, because CO₂ diffuses continuously from the pulmonary capillaries into the alveoli. As long as the CO₂ exhaled equals the CO₂ produced, alveolar PCO₂ stays constant.'},
+  {on:['det'],cap:'Alveolar PO₂ depends on the PO₂ of atmospheric air, the alveolar ventilation (the rate at which alveolar air is replaced) and the body’s O₂ consumption. At constant atmospheric pressure, it is alveolar ventilation and O₂ consumption that determine it.',q:'At constant atmospheric pressure, which two factors determine alveolar PO₂?',o:['Alveolar ventilation and the body’s O₂ consumption','Haemoglobin concentration and heart rate','Body temperature and blood volume','Surfactant and intrapleural pressure'],a:'Alveolar ventilation is the rate at which alveolar air is replaced by atmospheric air.'},
+  {on:['cyc'],cap:'Only a small fraction of the alveolar air is replaced with each breath, so alveolar PO₂ changes little during the respiratory cycle and arterial PO₂ is nearly constant. A sample of alveolar air must be taken after more than the dead space has been exhaled.'},
+  {on:['alt'],cap:'Atmospheric pressure depends on altitude and weather, and has a large effect on atmospheric and therefore alveolar PO₂. It has virtually no effect on alveolar PCO₂, because atmospheric air normally contains very little CO₂.',q:'Moving to high altitude mainly lowers which alveolar value?',o:['PO₂','PCO₂','Both equally','Neither'],a:'Atmospheric CO₂ is so low that alveolar PCO₂ hardly depends on it.'},
+  {on:[],cap:'At high altitude, O₂ uptake in the lungs is reduced because of the low PO₂ in the inhaled air. On top of Mount Everest (8848 m) atmospheric pressure is only 253 mmHg, compared with 760 mmHg at sea level, and no mammal can live permanently above 6000 m.'}]},
+ hh:{label:'Hyper- and hypoventilation',svg:M2B,steps:[
+  {on:['ax','nrm','o2','co2'],cap:'The graph shows alveolar PO₂ and PCO₂ at different levels of alveolar ventilation. Normal alveolar ventilation for a dog weighing 25 kg is about 2.5 L/min, giving alveolar PO₂ 100 and PCO₂ 40 mmHg.',q:'On the graph, which curve falls as alveolar ventilation increases?',o:['PCO₂','PO₂','Both curves','Neither curve'],a:'When ventilation increases without a change in CO₂ production, alveolar PCO₂ declines.'},
+  {on:['hyr','hy'],cap:'Hyperventilation: alveolar ventilation increases without any change in CO₂ production. Alveolar PCO₂ falls, and PO₂ rises towards the PO₂ of atmospheric air. Arterial PO₂ and PCO₂ change correspondingly.',q:'During hyperventilation, what happens to arterial PCO₂?',o:['It falls','It rises','It does not change','It falls to zero'],a:'Hyperventilation is defined as increased alveolar ventilation that reduces arterial PCO₂.'},
+  {on:['eq'],cap:'After a brief period, alveolar PCO₂ has fallen so far that the CO₂ exhaled once again equals the CO₂ produced. A new equilibrium is then established.'},
+  {on:['hor','ho'],cap:'Hypoventilation: reduced alveolar ventilation raises arterial PCO₂, and PO₂ falls. Changes in PO₂ are inversely related to those in PCO₂.',q:'On the graph, what happens to alveolar PO₂ when ventilation falls below 2.5 L/min?',o:['It falls','It rises','It stays at 100 mmHg','It rises towards 160 mmHg'],a:'Changes in PO₂ are inversely related to those in PCO₂, which rises.'},
+  {on:['reg'],cap:'The adequacy of alveolar ventilation is judged from arterial PCO₂ and PO₂. Normally alveolar PCO₂ varies little, because breathing is regulated to keep alveolar, and so arterial, PCO₂ as constant as possible.',q:'Which statement defines hypoventilation?',o:['Reduced alveolar ventilation that raises arterial PCO₂','Any slow breathing','Reduced ventilation that lowers arterial PCO₂','Increased ventilation that raises arterial PO₂'],a:'Hyper- and hypoventilation are defined by their effect on arterial PCO₂.'},
+  {on:['ex'],cap:'In exercise the body consumes more O₂, but alveolar PO₂ stays nearly constant because ventilation also increases.'}]},
+ enc:{label:'Case: A dog in a small space',svg:M2C,steps:[
+  {on:['case','room'],cap:'Case: A dog has been left in a small, enclosed space for a prolonged period. Discuss what may happen to its PCO₂ before pressing Next.'},
+  {on:['n'],cap:'Normally atmospheric air contains very little CO₂ (0.34 mmHg) compared with alveolar air (40 mmHg).'},
+  {on:['e'],cap:'If an animal is left in a small, enclosed space for a prolonged period, PCO₂ may increase to dangerous levels.',q:'What may happen to PCO₂ when an animal is left in a small, enclosed space for a long time?',o:['It may rise to dangerous levels','It falls to zero','It stays at 40 mmHg whatever happens','Only PO₂ changes'],a:'Alveolar PCO₂ stays at 40 mmHg only while the CO₂ exhaled equals the CO₂ produced.'},
+  {on:['ds'],cap:'Increasing the respiratory dead space may have a similar effect.',q:'Which change may have an effect on PCO₂ similar to an enclosed space?',o:['Increasing the respiratory dead space','Decreasing the respiratory dead space','Breathing fresh air at sea level','Lowering body temperature'],a:'At the end of expiration the dead space is filled with alveolar air, which is the first air to reach the alveoli at the next inspiration.'}]}}},
+
+{id:'exch',g:'Diffusion',title:'Gas exchange in lungs and tissues',scen:{
+ map:{label:'From air to cells',svg:M3A,steps:[
+  {on:['air','alv'],cap:'Air reaches the alveoli. Atmospheric air has PO₂ 160 and PCO₂ 0.34 mmHg; alveolar air has PO₂ 100 and PCO₂ 40 mmHg.'},
+  {on:['pul','pv'],cap:'Oxygen-poor blood pumped out of the right ventricle flows through the capillary network around the alveoli. At rest it arrives with PO₂ about 40 and PCO₂ about 46 mmHg.'},
+  {on:['dl'],cap:'O₂ diffuses down its partial pressure gradient from the alveoli (100) into the blood (40). CO₂ diffuses in the opposite direction, from the blood (46) into the alveoli (40).',q:'What drives O₂ from the alveoli into the pulmonary capillaries?',o:['The higher PO₂ in alveolar air than in the venous blood','Active transport by the alveolar cells','The pressure of inspiration','Surfactant'],a:'PO₂ is 100 mmHg in the alveoli and 40 mmHg in the blood arriving.'},
+  {on:['pa'],cap:'Blood normally flows so slowly through the lung capillaries that it leaves the lungs with the same PO₂ and PCO₂ as alveolar air: 100 and 40 mmHg.',q:'What are the PO₂ and PCO₂ of blood leaving the lungs at rest?',o:['About 100 and 40 mmHg','About 40 and 46 mmHg','About 160 and 0.34 mmHg','About 100 and 46 mmHg'],a:'Diffusion proceeds until the blood is in equilibrium with alveolar air.'},
+  {on:['sys','sa','cell'],cap:'Cells continuously consume O₂ and produce CO₂, so in the cells PO₂ is below 40 and PCO₂ above 46 mmHg. O₂ diffuses from the systemic capillaries through the interstitial fluid into the cells, while CO₂ diffuses the opposite way.'},
+  {on:['sv'],cap:'The gases diffuse easily through the capillary walls, so venous blood leaving the tissues has about the same partial pressures as the interstitial fluid: PO₂ about 40 and PCO₂ about 46 mmHg.'},
+  {on:['sm'],cap:'In the systemic capillaries PO₂ falls from 100 to 40 mmHg, but PCO₂ only rises from 40 to 46 mmHg. This difference is a consequence of the difference in solubility of the two gases.',q:'In the tissues PO₂ falls from 100 to 40 mmHg, but PCO₂ only rises from 40 to 46. Why?',o:['CO₂ is much more soluble than O₂','Cells produce very little CO₂','CO₂ cannot cross the capillary wall','Haemoglobin blocks CO₂'],a:'The difference between O₂ and CO₂ is a consequence of their difference in solubility.'},
+  {on:['grad'],cap:'The gradients are maintained because tissues keep consuming O₂ and producing CO₂, while ventilation keeps supplying O₂ to the alveoli and removing CO₂. O₂ therefore always diffuses from the alveoli to the blood and from the blood to the cells.'}]},
+ bar:{label:'Across the barrier',svg:M3B,steps:[
+  {on:['wall','lay'],cap:'Air in the alveoli is separated from blood in the lung capillaries by a layer of squamous epithelium, a thin basal lamina and the endothelium of the capillaries.'},
+  {on:['dim'],cap:'This diffusion distance is only about 0.7 µm (0.0007 mm). When an animal inhales deeply, distension of the lung tissue shortens it further.',q:'About how long is the diffusion distance between alveolar air and blood?',o:['About 0.7 µm','About 7 µm','About 0.7 mm','About 70 µm'],a:'Because diffusion distances are so short, extensive gas exchange can take place.'},
+  {on:['gr'],cap:'The graph follows the PO₂ of blood as it passes along a lung capillary. It starts at about 40 mmHg and rises towards alveolar PO₂.'},
+  {on:['half'],cap:'Over this extremely short distance, gas exchange at rest is completed before the blood has passed halfway through a lung capillary. The exchange capacity is therefore not fully used at rest.',q:'At rest, where along a lung capillary is O₂ exchange completed?',o:['Before the blood has passed halfway','Only at the very end','Never: blood leaves the lungs below alveolar PO₂','Only after the blood leaves the lungs'],a:'Exchange is already complete when the blood has passed halfway through the capillary.'},
+  {on:['bron'],cap:'Another set of pulmonary capillaries receives small amounts of arterial blood through the bronchial arteries, which supply the lung tissue itself with O₂ and nutrients.'}]},
+ fill:{label:'Fill in the map',build:buildMapEx}}},
+
+{id:'fact',g:'Diffusion',title:'Factors affecting diffusion',scen:{
+ f:{label:'What sets the diffusion rate',svg:M4A,steps:[
+  {on:['all','pp','l1'],cap:'Gas exchange between alveolar air and the pulmonary capillaries, and between tissue capillaries and cells, occurs entirely by diffusion. The rate of diffusion of a gas in a liquid increases with a greater difference in partial pressure.'},
+  {on:['sol','l2'],cap:'Diffusion rate also increases with solubility: the more soluble the gas, the more molecules are available for diffusion at a given partial pressure difference. CO₂ is about 20 times more soluble in water than O₂, so it diffuses about 20 times faster at identical gradients.',q:'At the same partial pressure gradient, how fast does CO₂ diffuse in water compared with O₂?',o:['About 20 times faster','At the same rate','About 20 times slower','About twice as fast'],a:'CO₂ is about 20 times more soluble, so more molecules are available for diffusion.'},
+  {on:['area','l3'],cap:'The area available for diffusion matters. Each alveolus is wrapped in a capillary network. Opening pulmonary capillaries that are closed at rest increases the capillary area; gradual fusion of alveoli in emphysema reduces the total area.'},
+  {on:['dist','l4'],cap:'As you saw, the diffusion distance is very short, and deep inspiration shortens it further. Accumulation of fluid in the lung tissue (lung oedema) increases the diffusion distance and reduces O₂ uptake.',q:'How does lung oedema affect O₂ uptake?',o:['It reduces it by increasing the diffusion distance','It increases it by moistening the alveoli','It has no effect','It reduces only CO₂ exchange'],a:'Accumulation of fluid in lung tissue increases the diffusion distance for O₂.'},
+  {on:['time','l5'],cap:'Contact time matters too. Because exchange at rest is completed halfway along the capillary, there is spare capacity: during intense physical exercise, gas exchange takes place throughout the length of the capillary.'},
+  {on:['co2'],cap:'When diffusion in the lungs is impaired, CO₂ is affected to a much lesser extent than O₂, because CO₂ diffuses more rapidly through the tissues.',q:'Why is CO₂ exchange less affected than O₂ exchange when diffusion is impaired?',o:['CO₂ diffuses more rapidly than O₂','There is less CO₂ to exchange','CO₂ is carried by surfactant','CO₂ does not cross the alveolar wall'],a:'CO₂ is about 20 times more soluble than O₂, so it diffuses faster.'}]},
+ ex:{label:'Diffusion during exercise',svg:M4B,steps:[
+  {on:['rest','rn'],cap:'At rest, some pulmonary capillaries are closed, and only part of each open capillary is needed for O₂ exchange.'},
+  {on:['ex'],cap:'At maximum physical activity, cardiac output, and so blood flow through the lungs, is 4–8 times greater than at rest. Venous blood returning to the lungs also contains less O₂.'},
+  {on:['e2'],cap:'Pulmonary capillaries that are closed at rest open. This increases the capillary area available for diffusion, and the speed of blood flow through the capillaries increases less than the rise in cardiac output.',q:'Why does the speed of blood flow through the lung capillaries rise less than cardiac output during exercise?',o:['Capillaries that are closed at rest open','The heart rate falls','The capillaries constrict','The alveoli shrink'],a:'Opening of closed capillaries means flow speed rises less than cardiac output.'},
+  {on:['e3'],cap:'Gas exchange now takes place throughout the length of the capillary. Forced inspirations distend the lung tissue more than at rest, so the diffusion distance decreases.'},
+  {on:['e5'],cap:'Venous PO₂ is lower than at rest, while alveolar ventilation increases in parallel with the intensity of exercise. The greater difference in partial pressure between alveolar air and capillary blood increases the rate of O₂ diffusion.',q:'Why does O₂ diffusion in the lungs speed up during exercise?',o:['Lower venous PO₂ makes the gradient from alveoli to blood steeper','Alveolar PO₂ rises above 160 mmHg','The barrier becomes thicker','Less blood flows through the lungs'],a:'A greater difference in partial pressure increases the rate of diffusion.'},
+  {on:['e6'],cap:'As a result, in most mammals the PO₂ of blood leaving the lungs during vigorous exercise is about 100 mmHg, the same as at rest.'}]},
+ race:{label:'Case: A galloping racehorse',svg:M4C,steps:[
+  {on:['case'],cap:'Case: A Thoroughbred racehorse (a full-blooded horse) has a lower arterial PO₂ during a hard gallop than at rest. Discuss possible reasons before pressing Next.'},
+  {on:['n'],cap:'In most mammals, blood leaving the lungs during vigorous exercise has a PO₂ of about 100 mmHg, the same as at rest.'},
+  {on:['obs'],cap:'In full-blooded horses and greyhounds, however, the PO₂ of blood leaving the lungs during hard physical exertion is lower than at rest. The reason for this is uncertain.',q:'In which animals is arterial PO₂ lower during hard exertion than at rest?',o:['Full-blooded horses and greyhounds','Cattle and sheep','All mammals','Pigs and goats'],a:'In most mammals it stays about 100 mmHg during vigorous exercise.'},
+  {on:['oe'],cap:'Fluid may accumulate in the lung tissue (lung oedema) during hard exercise in these animals. This increases the diffusion distance for O₂ and may play a significant role.',q:'How could lung oedema lower arterial PO₂ in a galloping horse?',o:['It increases the diffusion distance for O₂','It raises alveolar PO₂','It shortens the capillaries','It makes the barrier thinner'],a:'Accumulation of fluid in lung tissue reduces the uptake of O₂.'},
+  {on:[],cap:'Pulmonary oedema also occurs in congestive heart failure, where it impairs diffusion in the lungs. CO₂ is affected much less than O₂, because CO₂ diffuses more rapidly through the tissues.'}]},
+ emph:{label:'Case: Emphysema',svg:M4D,steps:[
+  {on:['case','n'],cap:'Case: A horse has had heaves (COPD) for years, and its expiration now depends on muscle contractions. Discuss what has happened to its alveoli before pressing Next.'},
+  {on:['r'],cap:'Diseases that narrow the airways increase resistance to airflow (COPD). Expiration is affected most, because expansion of the thoracic cage during inspiration tends to distend the airways.'},
+  {on:['e'],cap:'The increased flow resistance results in elevated pressure in the lungs and gradual fusion of alveoli. The total area available for diffusion of respiratory gases is reduced. This condition is called emphysema.',q:'Which factor in diffusion does emphysema reduce?',o:['The surface area for diffusion','The solubility of CO₂','The PO₂ of atmospheric air','The temperature of the blood'],a:'Fusion of alveoli reduces the total area available for diffusion of respiratory gases.'},
+  {on:['c'],cap:'In advanced cases the result is a severe deficiency in the O₂ supply to the tissues. PCO₂ in the body fluids also rises: a rise in arterial PCO₂ is called respiratory acidosis. Airway resistance is often so high that expiration also depends on muscle contractions.',q:'What happens to PCO₂ in the body fluids in advanced emphysema?',o:['It rises, causing respiratory acidosis','It falls','It does not change','It falls to atmospheric levels'],a:'A rise in arterial PCO₂ is called respiratory acidosis.'}]}}},
+
+{id:'vq',g:'Matching and the fetus',title:'Ventilation and perfusion',scen:{
+ vq:{label:'Matching air and blood',svg:M5A,steps:[
+  {on:['aT','aL','aR','def'],cap:'Optimal gas exchange in the lungs requires an appropriate ratio between ventilation (V) and blood flow (Q) in all alveoli: the V/Q ratio. Here two regions of lung tissue both have normal ventilation, perfusion and gas exchange.'},
+  {on:['quad'],cap:'In healthy quadrupeds, ventilation and perfusion in the different parts of the lungs are well matched, both at rest and during exercise. Gradients from the top to the bottom of the lungs are generally smaller in quadrupeds than in bipeds such as humans.',q:'In healthy quadrupeds, how well are ventilation and perfusion matched?',o:['Well matched at rest and during exercise','Matched only during exercise','Poorly matched at rest','Matched only in the lowest parts of the lungs'],a:'Gradients in ventilation and perfusion from the top to the bottom of the lungs are smaller in quadrupeds than in bipeds.'},
+  {on:['bT','bL','bR'],cap:'Lung disease may cause a mismatch between the supply of air and blood to individual alveoli. In the poorly ventilated region on the right, PO₂ falls and PCO₂ rises in the alveolar air and in the interstitial fluid around the pulmonary arterioles.'},
+  {on:['bC','hvc'],cap:'These arterioles constrict (hypoxic vasoconstriction). Perfusion of the poorly ventilated region falls, and a greater share of the blood goes to well-ventilated regions. This is the most important mechanism compensating for a mismatch.',q:'What makes the arterioles to a poorly ventilated region constrict?',o:['Low PO₂ and high PCO₂ in the surrounding interstitial fluid','High PO₂ in the alveoli','Increased surfactant','Low blood pressure in the heart'],a:'The constriction is caused by the lower PO₂ and higher PCO₂ of the interstitial fluid in poorly ventilated areas.'},
+  {on:['co2'],cap:'CO₂ exchange in the lungs is more resistant to a mismatch between ventilation and perfusion than O₂ exchange, because CO₂ diffuses more rapidly.'},
+  {on:['big'],cap:'If large regions of the lungs are poorly ventilated, the large mismatch also reduces the exchange of CO₂, and arterial PCO₂ rises. A rise in arterial PCO₂ is called respiratory acidosis.',q:'If large regions of the lungs are poorly ventilated, what happens to arterial PCO₂?',o:['It rises (respiratory acidosis)','It falls','It does not change','It falls to atmospheric levels'],a:'With a large mismatch, the exchange of CO₂ is also reduced.'},
+  {on:[],cap:'Local constriction of arterioles to poorly ventilated regions is beneficial to the animal. However, widespread pulmonary vasoconstriction due to a generally low alveolar PO₂ may have serious consequences, as the next case shows.'}]},
+ brisket:{label:'Case: Brisket disease',svg:M5B,steps:[
+  {on:['case'],cap:'Case: Cattle kept on pasture above 2300 m develop increased breathing at rest, dyspnoea and weakness on moderate exertion, and swelling of the brisket. Discuss the cause before pressing Next.'},
+  {on:['b1','a1','b2','a2','b3'],cap:'At high altitude (above about 2200–2300 m) the alveolar PO₂ is low. Pulmonary arterioles then constrict throughout the lungs, not just in a few poorly ventilated regions.',q:'What causes the pulmonary vasoconstriction in brisket disease?',o:['A generally low alveolar PO₂ at high altitude','High alveolar PCO₂ after a large meal','Too much surfactant','Cold air in the airways'],a:'At high altitude alveolar PO₂ is low throughout the lungs, so the arterioles constrict throughout the lungs.'},
+  {on:['a3','b4','a4','b5'],cap:'The vasoconstriction causes pulmonary hypertension, which increases the workload of the right ventricle.'},
+  {on:['a6','b6','a7'],cap:'Low alveolar PO₂ also enhances the production of erythrocytes. This increases blood viscosity, further increasing the resistance to blood flow through the lungs.',q:'How does increased production of erythrocytes worsen brisket disease?',o:['It makes the blood more viscous, adding resistance in the lungs','It blocks the alveoli','It lowers alveolar PO₂ directly','It stops the right ventricle'],a:'Higher viscosity further increases the resistance to blood flow through the lungs.'},
+  {on:['a5','b7','a8','b8'],cap:'Right-sided heart failure may follow. The disease is named after the oedema in the brisket region seen in cattle with any form of right-sided heart failure. The oedema gradually spreads from the brisket to other parts of the body.'},
+  {on:['n1','n2'],cap:'Eating plants that contain the toxin swainsonine (locoweeds) may intensify the condition, and the effort of finding feed on sparse high pasture may predispose to it. Cattle are particularly susceptible, but horses, sheep and goats can also be affected.',q:'Which species is particularly susceptible to brisket disease?',o:['Cattle','Horses','Sheep','Goats'],a:'Horses, sheep and goats can also be affected, but cattle are particularly susceptible.'}]}}},
+
+{id:'fetal',g:'Matching and the fetus',title:'Fetal gas exchange',scen:{
+ pl:{label:'The placenta',svg:M6A,steps:[
+  {on:['mat','fet'],cap:'The main function of the placenta is transport of material and heat between the blood of the fetus and the blood of the mother.'},
+  {on:['dif','tr'],cap:'Lipid-soluble compounds such as O₂ and CO₂ cross the placenta by simple diffusion. Glucose crosses by facilitated diffusion, and amino acids by active transport.',q:'How do O₂ and CO₂ cross the placenta?',o:['By simple diffusion','By active transport','By facilitated diffusion','Bound to glucose carriers'],a:'Like other lipid-soluble compounds, they diffuse through the placenta.'},
+  {on:['fall','cmp'],cap:'The placenta is not a perfect exchanger. This causes no problem for nutrients and waste products, which are exchanged slowly, but O₂ transfer is more difficult than in the lungs. Alveolar PO₂ is nearly constant, whereas maternal PO₂ falls along the maternal vessels that deliver O₂ to the fetal capillaries. This limits O₂ uptake by the fetus.',q:'Why is O₂ transfer more difficult in the placenta than in the lungs?',o:['Maternal PO₂ falls along the vessels that deliver O₂','The placenta has no blood supply','The fetus pumps O₂ back to the mother','Fetal blood contains no haemoglobin'],a:'In the lungs, alveolar PO₂ stays nearly constant.'}]},
+ ad:{label:'Fetal adaptations',svg:M6B,steps:[
+  {on:['ttl'],cap:'The fetus is adapted in several ways to an environment with a relatively low PO₂.'},
+  {on:['h1'],cap:'Fetal erythrocytes contain haemoglobin with a higher affinity for O₂ than adult haemoglobin: it binds O₂ more readily. In humans, this helps O₂ pass from maternal to fetal haemoglobin in the placenta. The fetal haemoglobin of many other species, for example ruminants, also has a higher affinity for O₂ than adult haemoglobin.'},
+  {on:['h1b'],cap:'Pigs and horses lack fetal haemoglobin. The high O₂ affinity of their fetal erythrocytes is due to a low level of 2,3-DPG, a substance in erythrocytes that binds to haemoglobin and reduces its O₂ affinity.',q:'How do the fetal erythrocytes of pigs and horses get their high O₂ affinity?',o:['A low level of 2,3-DPG','Fetal haemoglobin','A higher body temperature','More erythrocytes per litre'],a:'Pigs and horses lack fetal haemoglobin.'},
+  {on:['h2'],cap:'In some species fetal blood contains more haemoglobin per unit volume than adult blood. This applies particularly to humans, but also to lambs and calves.'},
+  {on:['h3'],cap:'Relative to body mass, cardiac output is much higher in a fetus than in adults.',q:'Relative to body mass, how does fetal cardiac output compare with that of adults?',o:['It is much higher','It is lower','It is the same','It is slightly lower'],a:'The fetus is adapted in several ways to an environment with a relatively low PO₂.'},
+  {on:['bth'],cap:'After birth, a high alveolar PO₂ ensures an adequate supply of O₂ to the body, even as fetal erythrocytes are gradually replaced by adult erythrocytes with a lower O₂ affinity.'}]}}}
+];
+
+const INTRO={
+ gases:{do:['Partial pressure: Predict the PO₂ of air before it appears.','Gases dissolving in water: Predict what happens in each panel before pressing Next.'],
+  lo:['Define partial pressure and calculate it from total pressure and the share of a gas.','State the partial pressures of O₂ and CO₂ in dry atmospheric air at sea level.','Explain how a gas dissolves in water and reaches equilibrium.','Compare the solubility of O₂ and CO₂, and state the effect of temperature.','Define the partial pressure of a gas dissolved in a liquid.']},
+ alv:{do:['Gas pressures in the alveoli: Predict why alveolar air differs from atmospheric air.','Hyper- and hypoventilation: Predict how each curve moves before the region appears.','Case: A dog in a small space: Discuss the case before pressing Next.'],
+  lo:['State normal alveolar PO₂ and PCO₂.','Explain why alveolar PO₂ is lower than atmospheric PO₂.','List the factors that determine alveolar PO₂.','Define hyperventilation and hypoventilation and their effects on PO₂ and PCO₂.','Explain the effect of altitude on alveolar PO₂ and PCO₂.']},
+ exch:{do:['From air to cells: Name each partial pressure before it appears.','Across the barrier: Predict where along the capillary exchange is complete.','Fill in the map: Recall the PO₂ and PCO₂ of each site.'],
+  lo:['Give the partial pressures of O₂ and CO₂ in air, alveoli, blood and cells.','Explain gas exchange in the lungs and in the tissues.','Describe the barrier between alveolar air and blood.','Explain why PCO₂ changes less than PO₂ in the tissues.']},
+ fact:{do:['What sets the diffusion rate: Predict each factor before it appears.','Diffusion during exercise: Predict how each factor changes.','Case: A galloping racehorse, Case: Emphysema: Discuss each case first.'],
+  lo:['List the factors that affect the rate of diffusion.','Explain why CO₂ diffuses faster than O₂.','Explain how O₂ uptake keeps pace with O₂ consumption during exercise.','Explain how lung oedema and emphysema impair gas exchange.']},
+ vq:{do:['Matching air and blood: Predict what the arterioles do in a poorly ventilated region.','Case: Brisket disease: Follow the chain one box at a time.'],
+  lo:['Define the V/Q ratio.','Explain hypoxic vasoconstriction.','Explain why CO₂ exchange is more resistant than O₂ exchange to a V/Q mismatch.','Explain the pathophysiology of brisket disease (pulmonary hypertension).']},
+ fetal:{do:['The placenta: Predict how gases cross the placenta.','Fetal adaptations: Name each adaptation before it appears.'],
+  lo:['Describe how O₂ and CO₂ cross the placenta.','Explain why O₂ transfer is more difficult in the placenta than in the lungs.','Describe the fetal adaptations for O₂ uptake.']}};
+
+const TESTX={
+ gases:[{q:'Dry air at sea level has a total pressure of 760 mmHg and contains 21% O₂. What is its PO₂?',o:['About 160 mmHg','About 21 mmHg','About 100 mmHg','760 mmHg'],a:'Partial pressure = total pressure × share of the gas.'},{q:'What is one atmosphere?',o:['760 mmHg (101.3 kPa)','100 mmHg','160 mmHg','40 mmHg'],a:'It is the average atmospheric pressure at sea level.'},{q:'What happens to the solubility of gases when water temperature falls?',o:['It increases','It decreases','It does not change','It falls to zero'],a:'Body temperature is nearly constant, so partial pressure sets how much gas dissolves in blood.'}],
+ alv:[{q:'What are normal alveolar PO₂ and PCO₂ at sea level?',o:['100 and 40 mmHg','160 and 0.34 mmHg','40 and 46 mmHg','100 and 46 mmHg'],a:'Alveolar PCO₂ is more than 100 times atmospheric PCO₂.'},{q:'Why does alveolar PO₂ change little during each breath?',o:['Only a small fraction of alveolar air is replaced with each breath','The alveoli close between breaths','Blood stops flowing during inspiration','Surfactant stores O₂'],a:'So arterial PO₂ is nearly constant.'},{q:'What is the normal alveolar ventilation of a 25 kg dog?',o:['About 2.5 L/min','About 25 L/min','About 0.25 L/min','About 7 L/min'],a:'It is the product of frequency and the difference between tidal volume and dead space.'}],
+ exch:[{q:'What are the PO₂ and PCO₂ of venous blood arriving at the lungs at rest?',o:['About 40 and 46 mmHg','About 100 and 40 mmHg','About 160 and 0.34 mmHg','About 46 and 40 mmHg'],a:'In the lungs O₂ diffuses in and CO₂ diffuses out.'},{q:'Which layers separate alveolar air from capillary blood?',o:['Squamous epithelium, basal lamina and capillary endothelium','Visceral and parietal pleura','Cartilage and smooth muscle','Mucus and cilia'],a:'Together they are only about 0.7 µm thick.'},{q:'Compared with interstitial fluid, PO₂ inside cells is…',o:['Slightly lower','Slightly higher','The same as in arterial blood','Above 100 mmHg'],a:'Cells continuously consume O₂.'}],
+ fact:[{q:'By how much does cardiac output rise at maximum physical activity?',o:['4–8 times','Not at all','About 20 times','About 1.5 times'],a:'Opening of closed capillaries keeps the rise in flow speed smaller.'},{q:'In emphysema, what happens to the alveoli?',o:['They gradually fuse, reducing the area for diffusion','They fill with surfactant','They become smaller and more numerous','They are lined by thicker cartilage'],a:'The total area available for diffusion is reduced.'},{q:'Which gas is affected less when diffusion in the lungs is impaired?',o:['CO₂','O₂','Both equally','Nitrogen only'],a:'CO₂ diffuses more rapidly through the tissues.'}],
+ vq:[{q:'What does the V/Q ratio describe?',o:['The ratio between ventilation and blood flow','The ratio between tidal volume and dead space','The ratio between PO₂ and PCO₂','The ratio between inspiration and expiration'],a:'Optimal gas exchange needs an appropriate V/Q ratio in all alveoli.'},{q:'Above what altitude can brisket disease develop in cattle?',o:['About 2200–2300 m','About 500 m','About 8000 m','Any altitude'],a:'The low alveolar PO₂ at high altitude causes widespread pulmonary vasoconstriction.'},{q:'Which ventricle is overloaded in brisket disease?',o:['The right ventricle','The left ventricle','Both ventricles equally','Neither'],a:'Pulmonary hypertension increases the workload of the right ventricle.'}],
+ fetal:[{q:'What is the main function of the placenta?',o:['Transport of material and heat between fetal and maternal blood','Production of fetal erythrocytes','Ventilation of the fetal lungs','Storage of O₂ for birth'],a:'O₂ and CO₂ cross it by simple diffusion.'},{q:'Which of these is a fetal adaptation to the relatively low PO₂?',o:['More haemoglobin per unit volume of blood, as in lambs and calves','Lower cardiac output relative to body mass','Haemoglobin with a lower O₂ affinity than adult haemoglobin','Fewer erythrocytes than in adult blood'],a:'Fetal blood in some species, particularly humans but also lambs and calves, has more haemoglobin per unit volume.'},{q:'After birth, what keeps the O₂ supply adequate as fetal erythrocytes are replaced?',o:['A high alveolar PO₂','A low alveolar PO₂','More fetal haemoglobin','Placental blood flow'],a:'The adult erythrocytes that replace them have a lower O₂ affinity.'}]};
+
+/* sidebar links to the other lectures */
+const LINKS=[['lecture-1.html','1. Ventilation'],['lecture-2.html','2. Gas exchange'],['lecture-3.html','3. Transport and control']];
+const CUR_LINK=1;
+
+MODS.forEach((m,i)=>m.n=i+1);
+const hashS=t=>{let h=7;for(const c of t)h=(h*31+c.charCodeAt(0))|0;return Math.abs(h);};
+function mcqBlock(q,o,expl,key){const sh=shOf(q,o.length),opts=o.map((x,i)=>({x,c:i===0})),rot=opts.slice(sh).concat(opts.slice(0,sh)),done=S.ans[key];
+  return `<div class="ask mcq" data-key="${key}"><b class="k">Ask the class</b><p class="mq">${q}</p><div class="mopts">${rot.map((r,i)=>`<button class="mopt${done&&r.c?' right':''}" data-c="${r.c?1:0}" ${done?'disabled':''}><span class="ml">${'ABCD'[i]}</span><span>${r.x}</span></button>`).join('')}</div><p class="mfb good" ${done?'':'hidden'}>Correct.</p><span class="ans" ${done?'':'hidden'}>${expl}</span></div>`;}
+function wireMcq(root,onRight){root.querySelectorAll('.mcq').forEach(box=>{box.querySelectorAll('.mopt').forEach(b=>b.onclick=()=>{const ok=b.dataset.c==='1',fb=box.querySelector('.mfb');fb.hidden=false;
+  if(!ok)box.dataset.miss=1;
+  if(ok){if(onRight)onRight(!box.dataset.miss);b.classList.add('right');fb.className='mfb good';fb.textContent='Correct.';S.ans[box.dataset.key]=1;box.querySelectorAll('.mopt').forEach(x=>x.disabled=true);box.querySelector('.ans').hidden=false;}
+  else{b.classList.add('wrong');b.disabled=true;fb.className='mfb bad';fb.textContent='Not quite. Try another option.';}});});}
+/* ---------- engine ---------- */
+const S={mod:null,scen:null,i:0,phase:1,predict:false,timer:null,ans:{}};
+const stage=$('#stage'),capEl=$('#cap'),extraEl=$('#extra'),scenEl=$('#scen');
+const steps=()=>S.mod.scen[S.scen].steps;
+const sp=()=>(S.predict&&steps().length>1)?0:1;
+const sel=(root,k)=>root.querySelectorAll(`[data-k="${k}"],[data-t="${k}"]`);
+function apply(root,st,now){
+  (st.on||[]).forEach(k=>sel(root,k).forEach(e=>{e.classList.add('on');if(now)e.classList.add('now');}));
+  (st.off||[]).forEach(k=>sel(root,k).forEach(e=>e.classList.remove('on','now')));
+  (st.dim||[]).forEach(k=>sel(root,k).forEach(e=>e.classList.add('dim')));
+  if(now)(st.hot||[]).forEach(k=>sel(root,k).forEach(e=>e.classList.add('hot')));
+  for(const[k,v]of Object.entries(st.set||{}))sel(root,k).forEach(e=>e.textContent=CAP(v));
+  for(const[k,v]of Object.entries(st.fill||{}))sel(root,k).forEach(e=>{const t=e.tagName.toLowerCase()==='g'?e.querySelector('rect,ellipse,path,circle'):e;if(t)t.style.fill=v;});
+  for(const[k,v]of Object.entries(st.w||{}))sel(root,k).forEach(e=>e.setAttribute('width',(v*+e.dataset.max).toFixed(1)));
+}
+function tween(e,a,b){const t0=performance.now(),D=700;const f=t=>{const p=Math.min(1,(t-t0)/D),q=1-Math.pow(1-p,3);e.setAttribute('width',(a+(b-a)*q).toFixed(1));if(p<1)requestAnimationFrame(f);};e.setAttribute('width',a.toFixed(1));requestAnimationFrame(f);}
+function draw(){
+  const m=S.mod,st=steps(),cur=st[S.i];
+  stage.innerHTML=m.scen[S.scen].svg||m._svg;const root=stage.firstElementChild;
+  const prevW={};st.slice(0,S.i).forEach(s=>Object.assign(prevW,s.w||{}));
+  for(let j=0;j<=S.i;j++)apply(root,st[j],j===S.i);
+  for(const[k,v]of Object.entries(cur.w||{}))if(k in prevW&&!matchMedia('(prefers-reduced-motion: reduce)').matches)sel(root,k).forEach(e=>tween(e,prevW[k]*e.dataset.max,v*e.dataset.max));
+  const hide=S.phase===0;stage.classList.toggle('predict-hide',hide);
+  capEl.innerHTML=hide?`<div class="ask" style="margin-top:0"><b class="k">Predict</b>What happens in this step? Discuss it, then press Next to reveal.</div>`:`<p class="cap">${cur.cap}</p>`;
+  const one=st.length===1;$('#ctrl').classList.toggle('single',one);
+  $('#count').textContent=`Step ${S.i+1} of ${st.length}`;
+  $('#bBack').disabled=S.i===0&&S.phase===sp();
+  $('#bNext').disabled=S.i===st.length-1&&S.phase===1;
+  $('#bPlay').textContent=S.timer?'Pause':(S.i===st.length-1&&S.phase===1?'Replay':'Play');
+  if(m.after)m.after(root);
+}
+function next(){const st=steps();if(S.phase===0){S.phase=1;}else if(S.i<st.length-1){S.i++;S.phase=sp();}else return false;draw();return true;}
+function back(){if(S.i>0){S.i--;S.phase=1;}else if(S.phase===1&&sp()===0){S.phase=0;}else return;draw();}
+function stopPlay(){clearTimeout(S.timer);S.timer=null;const b=$('#bPlay');if(b)b.textContent='Play';}
+function play(){if(S.timer){stopPlay();return;}const st=steps();if(S.i===st.length-1&&S.phase===1){S.i=0;S.phase=sp();draw();}
+  const tick=()=>{const c=steps()[S.i];S.timer=setTimeout(()=>{if(!next()){stopPlay();return;}if(S.i===steps().length-1&&S.phase===1){stopPlay();draw();return;}tick();},S.phase===0?4000:(c.dur||6500));};
+  tick();$('#bPlay').textContent='Pause';}
+function openModule(id){
+  const m=MODS.find(x=>x.id===id)||MODS[0];
+  stopPlay();S.mod=m;S.i=0;
+  document.querySelectorAll('.nav a').forEach(a=>{if(a.dataset.id===m.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+  $('#mt').textContent=`${m.n}. ${m.title}`;$('#mref').textContent='';document.title=`${m.title}: ${SET_TITLE}`;
+  showIntro(m);
+  stage.className='stage';
+  if(m.build){scenEl.innerHTML='';extraEl.innerHTML=m.extra||'';$('#panel').hidden=true;m.build(stage,extraEl);return;}
+  if(!m._svg&&m.svg)m._svg=typeof m.svg==='function'?m.svg():m.svg;
+  const keys=Object.keys(m.scen);S.scen=keys[0];
+  scenEl.innerHTML=keys.length>1?keys.map(k=>`<button data-s="${k}" aria-pressed="${k===S.scen}">${m.scen[k].label}</button>`).join(''):'';
+  scenEl.querySelectorAll('button').forEach(b=>b.onclick=()=>{stopPlay();S.scen=b.dataset.s;S.i=0;scenEl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));showScen(m);});
+  showScen(m);
+}
+function showScen(m){
+  const sc=m.scen[S.scen];stage.className='stage';
+  if(sc.build){$('#panel').hidden=true;extraEl.innerHTML='';sc.build(stage,extraEl);return;}
+  $('#panel').hidden=false;extraEl.innerHTML=m.extra||'';
+  if(m.init)m.init(extraEl);
+  S.phase=sp();draw();if(m.autoplay&&!S.introOpen)play();
+}
+
+function showIntro(m){const it=INTRO[m.id];if(!it)return;S.introOpen=true;
+  $('#introN').textContent=`Module ${m.n}`;$('#introT').textContent=m.title;
+  $('#introDo').innerHTML=it.do.filter(x=>!x.includes('Ask the class')).concat('When you have finished, press Test yourself below the module title.').map(x=>`<li>${x}</li>`).join('');$('#introLo').innerHTML=it.lo.map(x=>`<li>${x}</li>`).join('');
+  $('#intro').hidden=false;setTimeout(()=>$('#introGo').focus(),30);}
+function closeIntro(){if(!S.introOpen)return;S.introOpen=false;$('#intro').hidden=true;const m=S.mod;
+  if(m&&m.autoplay&&m.scen&&!m.scen[S.scen].build)play();}
+$('#introGo').onclick=closeIntro;
+$('#intro').addEventListener('click',e=>{if(e.target.id==='intro')closeIntro();});
+$('#bIntro').onclick=()=>{stopPlay();if(S.mod.scen&&!S.mod.build)draw();showIntro(S.mod);};
+
+const nodeName=n=>n.l.split('\n')[0].replace(/\|/g,' ');
+function buildTest(m){const out=[],seen=new Set(),add=(q,o,a)=>{if(seen.has(q))return;seen.add(q);out.push({q,o,a});};
+  if(m.scen)Object.values(m.scen).forEach(sc=>(sc.steps||[]).forEach(st=>{if(st.q&&st.o)add(st.q,st.o,st.a||'');}));
+  (TESTX[m.id]||[]).forEach(x=>add(x.q,x.o,x.a));
+  if(m.game){const pool=m.nodes.filter(n=>n.id!=='root');m.game.items.forEach((x,i)=>{const others=pool.filter(n=>n.id!==x.a&&!(x.not||[]).includes(n.id)),ds=x.d?x.d.map(id=>pool.find(n=>n.id===id)):[0,1,2].map(k=>others[(i+k*2)%others.length]);add(x.t,[nodeName(pool.find(n=>n.id===x.a)),...ds.map(nodeName)],x.w);});}
+  return out;}
+
+var QPOS=null;const QPAT=[2,0,3,1,3,1,2,0];
+function shOf(q,n){if(!QPOS){QPOS={};let k=0;MODS.forEach(m=>buildTest(m).forEach(it=>{if(!(it.q in QPOS))QPOS[it.q]=QPAT[k++%8];}));}
+  const p=(q in QPOS?QPOS[q]:hashS(q))%n;return (n-p)%n;}
+
+const QZ={list:[],i:0,score:0,open:false};
+function quizRender(){const body=$('#qBody'),nx=$('#qNext');
+  if(QZ.i>=QZ.list.length){$('#qProg').textContent='Finished';body.innerHTML=`<p class="qscore">${QZ.score} of ${QZ.list.length}</p><p style="text-align:center;margin:0">answered correctly on the first try.</p>`;nx.textContent='Try again';return;}
+  const it=QZ.list[QZ.i],key='quiz|'+QZ.i;delete S.ans[key];
+  $('#qProg').textContent=`Question ${QZ.i+1} of ${QZ.list.length}`;
+  body.innerHTML=mcqBlock(it.q,it.o,it.a,key).replace('<b class="k">Ask the class</b>','');
+  wireMcq(body,first=>{if(first)QZ.score++;});
+  nx.textContent=QZ.i===QZ.list.length-1?'See my score':'Next question';}
+function openQuiz(){stopPlay();QZ.list=buildTest(S.mod);QZ.i=0;QZ.score=0;QZ.open=true;$('#qT').textContent='Test yourself: '+S.mod.title;$('#quiz').hidden=false;quizRender();setTimeout(()=>$('#qNext').focus(),30);}
+function closeQuiz(){QZ.open=false;$('#quiz').hidden=true;}
+$('#bTest').onclick=openQuiz;$('#qClose').onclick=closeQuiz;
+$('#quiz').addEventListener('click',e=>{if(e.target.id==='quiz')closeQuiz();});
+$('#qNext').onclick=()=>{if(QZ.i>=QZ.list.length){QZ.i=0;QZ.score=0;}else QZ.i++;quizRender();};
+/* nav */
+let navHTML='',lastG='';
+MODS.forEach(m=>{if(m.g!==lastG){navHTML+=`<div class="grp">${m.g}</div>`;lastG=m.g;}navHTML+=`<a href="#${m.id}" data-id="${m.id}"><span class="n">${m.n}</span><span>${m.title}</span></a>`;});
+$('#nav').innerHTML=navHTML;
+$('#bNext').onclick=()=>{stopPlay();next();};
+$('#bBack').onclick=()=>{stopPlay();back();};
+$('#bPlay').onclick=play;
+$('#pred').onchange=e=>{S.predict=e.target.checked;if(S.mod&&S.mod.scen){S.phase=sp();draw();}};
+$('#bPresent').onclick=()=>{const on=document.body.classList.toggle('present');$('#bPresent').setAttribute('aria-pressed',on);$('#bPresent').textContent=on?'Show modules':'Present';};
+document.addEventListener('keydown',e=>{
+  if(S.introOpen){if(e.key==='Escape'||e.key==='Enter'){e.preventDefault();closeIntro();}return;}
+  if(QZ.open){if(e.key==='Escape')closeQuiz();return;}
+  const tag=(e.target.tagName||'').toLowerCase();if(['input','select','textarea'].includes(tag))return;
+  if(e.key==='Escape'&&document.body.classList.contains('present')){$('#bPresent').click();return;}
+  if(!S.mod||S.mod.build||$('#panel').hidden)return;
+  if(e.key==='ArrowRight'){e.preventDefault();stopPlay();next();}
+  else if(e.key==='ArrowLeft'){e.preventDefault();stopPlay();back();}
+});
+window.addEventListener('hashchange',()=>openModule(location.hash.slice(1)));
+openModule(location.hash.slice(1));
+
+
+</script>
+</body>
+</html>
